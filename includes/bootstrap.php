@@ -319,7 +319,6 @@ function render_top_header(string $active = 'packs'): void
               <?php foreach (PACK_LABELS as $slug => $label): ?>
               <a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container-low transition-colors" href="<?php echo htmlspecialchars(step_url(1, $slug)); ?>"><?php echo htmlspecialchars($label); ?></a>
               <?php endforeach; ?>
-              <a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container-low transition-colors" href="pack-detail.php?pack=particulier">Pack Particulier</a>
             </div>
           </div>
         </div>
@@ -661,7 +660,6 @@ function render_footer(): void
         <a class="font-body-sm text-body-sm text-surface-container-high hover:text-white transition-colors" href="booster-decouverte.php">Pack Booster</a>
         <a class="font-body-sm text-body-sm text-surface-container-high hover:text-white transition-colors" href="classic-decouverte.php">Pack Classic</a>
         <a class="font-body-sm text-body-sm text-surface-container-high hover:text-white transition-colors" href="wellbeing-decouverte.php">Pack Wellbeing</a>
-        <a class="font-body-sm text-body-sm text-surface-container-high hover:text-white transition-colors" href="pack-detail.php?pack=particulier">Pack Particulier</a>
       </div>
       <div class="flex flex-col gap-space-xs">
         <h4 class="font-label-md text-label-md uppercase tracking-wider text-inverse-primary font-bold">Ressources</h4>
