@@ -106,6 +106,18 @@ require __DIR__ . '/includes/bootstrap.php';
                     <button class="btn light" onclick="showPack(4)">Explorer Premium RH ↗</button>
                 </div>
             </section>
+            <section class="section comparison" id="comparer">
+                <span class="eyebrow">CHOISIR EN CONFIANCE</span>
+                <h2>Quel pack pour votre besoin ?</h2>
+                <div id="compareTable"></div>
+            </section>
+            <section class="section resource-preview" id="ressources">
+                <span class="eyebrow">UN PREMIER PAS, SANS INSCRIPTION</span>
+                <h2>Essayez. Écoutez.<br>Faites le point.</h2>
+                <p>Des outils courts pour découvrir notre approche à votre rythme.</p>
+                <div id="resourcePreview" class="wb-grid"></div>
+                <a class="btn" href="bibliotheque.php">Toutes les ressources</a>
+            </section>
             <section class="approach section" id="approche">
                 <div>
                     <div class="eyebrow">UNE RELATION, AVANT TOUT</div>
@@ -135,11 +147,12 @@ require __DIR__ . '/includes/bootstrap.php';
                         <span>03</span>
                         <div>
                             <h3>Vous avancez avec un cadre clair</h3>
-                            <p>Après validation des modalités et ouverture des réservations, votre accompagnement pourra démarrer. Dès maintenant, votre espace personnel vous aide à organiser vos premiers pas.</p>
+                            <p>Une fois les modalités validées, votre accompagnement démarre : rendez-vous, consentement et paiement sécurisé. Votre espace personnel vous aide à organiser vos premiers pas.</p>
                         </div>
                     </li>
                 </ol>
             </section>
+            <div id="home-testimonials"></div>
             <section class="faq section" id="questions">
                 <div>
                     <div class="eyebrow">EN TOUTE SIMPLICITÉ</div>
@@ -191,9 +204,10 @@ require __DIR__ . '/includes/bootstrap.php';
             <a href="#accompagnements">Découvrir les accompagnements ↑</a>
             <div class="footer-links">
                 <a class="footer-account" href="mon-espace.php">Mon espace personnel</a>
+                <button onclick="infoModal()">Données et fonctionnement</button>
             </div>
             <div class="footnote">
-                © 2026 NexRaiz <span>Ressources accessibles · Réservations à venir</span>
+                © 2026 NexRaiz <span>Ressources accessibles librement · Parcours d'accompagnement disponible</span>
             </div>
         </footer>
         <dialog id="modal">
@@ -201,6 +215,19 @@ require __DIR__ . '/includes/bootstrap.php';
             <div id="modalBody"></div>
         </dialog>
         <script src="marquete/app.js"></script>
+        <script src="marquete/pack-journey.js"></script>
+        <script>
+        (function () {
+            document.getElementById('compareTable').innerHTML = `<div class="table-scroll"><table><caption class="sr-only">Les cinq accompagnements NexRaiz et leurs différences</caption><thead><tr><th scope="col">Le pack</th><th scope="col">Votre besoin</th><th scope="col">Le premier objectif</th><th scope="col">Découvrir</th></tr></thead><tbody>${packs.map((p, i) => `<tr><th scope="row">${p.name}</th><td>${fusionOffers[i].audience}</td><td>${fusionOffers[i].result}</td><td><button class="back" onclick="showPack(${i})" aria-label="Explorer ${p.name}">Explorer</button></td></tr>`).join('')}</tbody></table></div>`;
+            document.getElementById('resourcePreview').innerHTML = [
+                resourceCard('QUESTIONNAIRE', '3 minutes', 'Quel premier pas pour ma situation ?', 'Clarifier une difficulté professionnelle.', 'packQuiz(0)', 'Faire le point'),
+                resourceCard('PODCAST', 'Environ 2 minutes', 'Donner du relief à son CV', 'Une capsule disponible en voix féminine ou masculine.', 'packAudio(2)', 'Écouter'),
+                `<article class="wb-card pack-resource"><img class="resource-poster" src="marquete/video/wellbeing-1-poster.jpg" alt="Illustration du film La journée de trop"><div class="wb-card-copy"><span class="eyebrow">FILM ANIMÉ AVEC SON</span><h3>La journée de trop</h3><p>Une histoire sur la surcharge et le choix d’une priorité.</p><button onclick="playFilm(3)">Regarder le film</button></div></article>`
+            ].join('');
+            var trustHome = document.getElementById('home-testimonials');
+            if (trustHome) trustHome.outerHTML = testimonialSection('home-testimonials');
+        })();
+        </script>
         <?php if ($utilisateurAccueil): ?>
         <script>
         (function () {

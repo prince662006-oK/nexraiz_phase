@@ -30,7 +30,8 @@ const packs = [{
     name: 'Premium RH',
     tag: 'UN PARCOURS GLOBAL',
     promise: 'Les quatre accompagnements réunis autour de vous.',
-    items: ['Assistance RH : aborder vos difficultés professionnelles', 'Classic RH : renforcer votre candidature', 'Booster RH : préparer votre évolution', 'Wellbeing : soutenir votre équilibre']
+    items: ['Assistance RH : aborder vos difficultés professionnelles', 'Classic RH : renforcer votre candidature', 'Booster RH : préparer votre évolution', 'Wellbeing : soutenir votre équilibre'],
+    url: 'premium-decouverte.php'
 }];
 const modal = document.getElementById('modal')
   , body = document.getElementById('modalBody');
