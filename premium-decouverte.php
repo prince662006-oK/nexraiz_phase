@@ -4,6 +4,7 @@ require __DIR__ . '/includes/bootstrap.php';
 render_head('Pack Premium RH — Découverte', "Le Pack Premium RH NexRaiz réunit les quatre accompagnements (Assistance, Classic, Booster, Wellbeing) autour de votre parcours professionnel.");
 render_top_header();
 ?>
+<style>@import url('marquete/style.css');</style>
 <main class="pt-16">
 <div id="pack-world"></div>
 </main>

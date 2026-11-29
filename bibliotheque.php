@@ -4,6 +4,7 @@ require __DIR__ . '/includes/bootstrap.php';
 render_head('Bibliothèque NexRaiz — Ressources gratuites', "Questionnaires, carnets, podcasts et films animés : toutes les ressources gratuites NexRaiz, classées par pack et par format.");
 render_top_header('ressources');
 ?>
+<style>@import url('marquete/style.css');</style>
 <main class="pt-16">
 <section class="section library-head">
   <span class="eyebrow">LA BIBLIOTHÈQUE NEXRAIZ · ACCÈS LIBRE</span>

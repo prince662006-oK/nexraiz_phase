@@ -4,6 +4,7 @@ require __DIR__ . '/includes/bootstrap.php';
 render_head('Pack Wellbeing — Découverte', "Le Pack Wellbeing NexRaiz vous accompagne pour réduire le stress, améliorer votre bien-être et retrouver une vie plus sereine, au travail comme dans la vie.");
 render_top_header();
 ?>
+<style>@import url('marquete/style.css');</style>
 <main class="pt-16">
 <?php render_stepper('wellbeing', 1); ?>
 <div id="pack-world"></div>

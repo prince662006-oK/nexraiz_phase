@@ -4,6 +4,7 @@ require __DIR__ . '/includes/bootstrap.php';
 render_head('Pack Booster — Découverte', "Le Pack Booster NexRaiz vous accompagne pour accélérer votre carrière : positionnement, branding, leadership et coaching individuel.");
 render_top_header();
 ?>
+<style>@import url('marquete/style.css');</style>
 <main class="pt-16">
 <?php render_stepper('booster', 1); ?>
 <div id="pack-world"></div>
