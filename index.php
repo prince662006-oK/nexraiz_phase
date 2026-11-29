@@ -6,7 +6,7 @@ require __DIR__ . '/includes/bootstrap.php';
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width,initial-scale=1">
-        <title>NexRaiz — Votre prochain chapitre commence ici</title>
+        <title>NexRaiz — Vos parcours, un même élan</title>
         <meta name="description" content="Emploi, évolution, difficultés au travail, équilibre : découvrez les accompagnements NexRaiz pour votre vie professionnelle.">
         <link rel="icon" href="uploads/LOGO0.png" type="image/png">
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
@@ -27,9 +27,9 @@ require __DIR__ . '/includes/bootstrap.php';
                         GRANDIR, À VOTRE RYTHME
                     </div>
                     <h1>
-                        Votre prochain<br>
-                        chapitre<br>
-                        commence <em>ici.</em>
+                        Votre avenir.<br>
+                        Votre équilibre.<br>
+                        <em>Un nouvel élan.</em>
                     </h1>
                     <p>Un emploi à trouver. Une envie d’évoluer. Le besoin de souffler. Quel que soit votre moment de vie professionnelle, avançons ensemble.</p>
                     <button class="btn" onclick="startQuiz()">
@@ -48,12 +48,12 @@ require __DIR__ . '/includes/bootstrap.php';
                 </div>
                 <div class="hero-visual">
                     <img src="marquete/hero.jpg" alt="Une professionnelle souriante devant son ordinateur" width="900" height="1100">
-                    <div class="photo-label">VOTRE PARCOURS. VOS POSSIBILITÉS.</div>
+                    <div class="photo-label">LE CAPITAL HUMAIN, AU CŒUR.</div>
                     <div class="floating">
                         <span class="sun">✳</span>
                         <div>
-                            Vous n’avez pas à<br>
-                            <strong>tout faire seul.</strong>
+                            Un premier pas.<br>
+                            <strong>De nouvelles possibilités.</strong>
                         </div>
                     </div>
                 </div>
@@ -120,22 +120,22 @@ require __DIR__ . '/includes/bootstrap.php';
                     <li>
                         <span>01</span>
                         <div>
-                            <h3>On fait le point</h3>
-                            <p>Vous partagez votre situation et vos attentes pour identifier vos priorités.</p>
+                            <h3>Vous explorez librement</h3>
+                            <p>Un questionnaire, un podcast ou un exercice vous aide à identifier un premier besoin.</p>
                         </div>
                     </li>
                     <li>
                         <span>02</span>
                         <div>
-                            <h3>On trace votre chemin</h3>
-                            <p>Nous définissons un accompagnement et des actions adaptés à votre objectif.</p>
+                            <h3>Vous préparez votre échange</h3>
+                            <p>Vous choisissez un pack et préparez vos attentes. La durée, le tarif et les intervenants seront précisés avant tout engagement.</p>
                         </div>
                     </li>
                     <li>
                         <span>03</span>
                         <div>
-                            <h3>Vous avancez, accompagné</h3>
-                            <p>Des échanges, des outils et des étapes concrètes pour soutenir votre progression.</p>
+                            <h3>Vous avancez avec un cadre clair</h3>
+                            <p>Après validation des modalités et ouverture des réservations, votre accompagnement pourra démarrer. Dès maintenant, votre espace personnel vous aide à organiser vos premiers pas.</p>
                         </div>
                     </li>
                 </ol>
@@ -188,10 +188,12 @@ require __DIR__ . '/includes/bootstrap.php';
             <p>
                 Structurer. Sécuriser. Développer.<br>Abidjan · Côte d’Ivoire
             </p>
-            <a class="footer-account" href="mon-espace.php">Mon espace ↗</a>
             <a href="#accompagnements">Découvrir les accompagnements ↑</a>
+            <div class="footer-links">
+                <a class="footer-account" href="mon-espace.php">Mon espace personnel</a>
+            </div>
             <div class="footnote">
-                © 2026 NexRaiz <span>Version de présentation · Inscriptions prochainement</span>
+                © 2026 NexRaiz <span>Ressources accessibles · Réservations à venir</span>
             </div>
         </footer>
         <dialog id="modal">
