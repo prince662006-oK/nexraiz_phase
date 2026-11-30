@@ -60,7 +60,7 @@ main [class*="font-"]{font-family:'Poppins',Arial,sans-serif!important;}
 <main class="flex flex-col relative w-full pt-16 pb-space-4xl md:pb-space-2xl bg-[#F8F9FF] min-h-[calc(100vh-5rem)]">
 
 <!-- HERO -->
-<section class="relative w-full overflow-hidden bg-[#FDF6E9]">
+<section class="growth relative w-full overflow-hidden bg-[#FDF6E9]">
   <div class="relative z-10 max-w-6xl mx-auto px-gutter-mobile lg:px-gutter-desktop py-space-2xl grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-space-xl items-center">
     <div class="reveal-left is-visible flex flex-col items-start gap-space-sm">
       <nav aria-label="Fil d'ariane" class="flex items-center gap-space-2xs font-body-sm text-body-sm text-[#8A6D00] flex-wrap">
@@ -68,26 +68,26 @@ main [class*="font-"]{font-family:'Poppins',Arial,sans-serif!important;}
         <span class="material-symbols-outlined text-[16px] text-[#8A6D00]/50">chevron_right</span>
         <span class="text-[#13203F] font-semibold">Pack Booster</span>
       </nav>
+      <span class="font-label-md text-[11px] uppercase tracking-widest text-[#8A6D00] font-bold">NexRaiz · Pack Booster RH</span>
       <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-[#0B1C30] font-bold tracking-tight">La suite de votre parcours se prépare maintenant.</h1>
       <p class="font-body-md text-body-md text-[#444653] max-w-xl text-justify">
         Évolution, mobilité, reconversion ou prise de fonction : clarifiez votre direction et préparez votre prochaine étape professionnelle.
       </p>
       <div class="flex flex-col sm:flex-row items-start sm:items-center gap-space-md pt-space-sm">
-        <a href="<?php echo htmlspecialchars(step_url(2, 'booster')); ?>" class="bst-pulse inline-flex items-center justify-center px-space-lg py-3.5 rounded-lg bg-[#FFC700] text-[#13203F] font-label-lg text-label-lg font-semibold shadow-lg hover:bg-[#E6B400] hover:-translate-y-0.5 transition-all">
+        <a href="<?php echo htmlspecialchars(step_url(2, 'booster')); ?>" class="inline-flex items-center justify-center px-space-lg py-3.5 rounded-lg bg-[#13203F] text-white font-label-lg text-label-lg font-semibold shadow-lg hover:bg-[#1E3650] hover:-translate-y-0.5 transition-all">
           Préparer ma prochaine étape <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
         </a>
-        <a href="#parcours" class="font-label-lg text-label-lg text-[#13203F] underline underline-offset-4 hover:text-[#2563EB] transition-colors">
-          Découvrir le programme
-        </a>
       </div>
+      <button type="button" onclick="document.getElementById('pack-mini-resources').scrollIntoView({behavior:'smooth'})" class="font-label-md text-[13px] text-[#8A6D00] underline underline-offset-4 hover:text-[#13203F] transition-colors bg-transparent border-0 p-0 cursor-pointer">
+        Essayer les outils gratuits
+      </button>
+      <span class="font-label-md text-[12px] text-[#8A6D00]">Évolution · Mobilité · Reconversion</span>
     </div>
-    <div class="reveal-right is-visible relative flex items-center justify-center min-h-[260px]">
-      <span class="absolute -top-2 right-6 text-[64px] text-[#FFC700]" aria-hidden="true">↗</span>
-      <div class="relative w-full max-w-xs flex flex-col gap-space-sm">
-        <div class="bg-white rounded-xl shadow-md p-space-md font-label-lg text-label-lg text-[#13203F] font-bold">01 · Clarifier</div>
-        <div class="bg-white rounded-xl shadow-md p-space-md font-label-lg text-label-lg text-[#13203F] font-bold ml-space-lg">02 · Explorer</div>
-        <div class="bg-[#13203F] rounded-xl shadow-md p-space-md font-label-lg text-label-lg text-white font-bold ml-space-2xl">03 · Avancer</div>
-      </div>
+    <div class="world-art" aria-hidden="true">
+      <div class="growth-arrow">↗</div>
+      <div class="stair s1">01 · Clarifier</div>
+      <div class="stair s2">02 · Explorer</div>
+      <div class="stair s3">03 · Avancer</div>
     </div>
   </div>
 </section>
