@@ -62,6 +62,14 @@ main{overflow-x:hidden;}
 @keyframes classic-float{0%,100%{transform:translateY(0);}50%{transform:translateY(-8px);}}
 .classic-float{animation:classic-float 4.5s ease-in-out infinite;}
 @media (prefers-reduced-motion:reduce){.classic-pulse-dot,.classic-float{animation:none;}}
+#equipeCarousel .trust-profile{max-width:620px;margin:0 auto;grid-template-columns:120px 1fr;align-items:center;}
+#equipeCarousel .trust-portrait{min-height:0;height:120px;padding:10px;gap:8px;}
+#equipeCarousel .trust-portrait svg,#equipeCarousel .trust-portrait span{display:none;}
+#equipeCarousel .trust-profile-copy{padding:20px;}
+#equipeCarousel .trust-profile-copy h3{font-size:20px;margin:6px 0;}
+#equipeCarousel .trust-profile-copy p{font-size:14px;margin:0;}
+#equipeCarousel .trust-profile-copy small{font-size:11px;margin-top:8px;}
+@media(max-width:480px){#equipeCarousel .trust-profile{grid-template-columns:1fr;}#equipeCarousel .trust-portrait{height:140px;}}
 </style>
 <main class="flex flex-col relative w-full pt-16 pb-space-4xl md:pb-space-2xl bg-surface">
 
