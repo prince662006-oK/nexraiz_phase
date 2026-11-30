@@ -575,7 +575,12 @@ main{overflow-x:hidden;}
 <script>
 document.getElementById('pack-mini-resources').innerHTML =
   resourceCard('QUESTIONNAIRE', '3 minutes', packContent[1].quizTitle, 'Trois questions pour organiser votre réflexion et choisir une première ressource.', 'packQuiz(1)', 'Commencer') +
+  resourceCard('CHECKLIST', '2 minutes', 'Mes repères avant de commencer', 'Repérez les points déjà préparés et ceux qu\'il reste à clarifier.', 'packCheck(1)', 'Faire le point') +
+  resourceCard('EXEMPLE COMMENTÉ', '2 minutes', 'Une ligne de CV, avant et après', 'Un exemple fictif pour rendre une expérience plus précise, sans inventer de résultats.', 'cvExample()', 'Voir l\'exemple') +
+  resourceCard('CARNET PERSONNEL', '3 minutes', packContent[1].tools[0].title, 'Un espace pour préparer vos idées. Vos notes peuvent être téléchargées.', 'packJournal(1,0)', 'Ouvrir mon carnet') +
+  resourceCard('CARNET PERSONNEL', '3 minutes', packContent[1].tools[1].title, 'Un espace pour préparer vos idées. Vos notes peuvent être téléchargées.', 'packJournal(1,1)', 'Ouvrir mon carnet') +
   resourceCard('PODCAST · 2 VOIX', 'Environ 2 minutes', packPodcasts[2].title, 'Une capsule audio, voix féminine ou masculine, avec transcription.', 'packAudio(2)', 'Écouter') +
+  resourceCard('PODCAST · 2 VOIX', 'Environ 2 minutes', packPodcasts[3].title, 'Une capsule audio, voix féminine ou masculine, avec transcription.', 'packAudio(3)', 'Écouter') +
   resourceCard('FILM ANIMÉ AVEC SON', 'Lecture continue', filmCatalog[1].title, 'Une histoire fictive pour illustrer un premier pas.', 'playFilm(1)', 'Regarder le film');
 </script>
 
