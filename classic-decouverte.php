@@ -317,32 +317,34 @@ main{overflow-x:hidden;}
       <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-surface font-bold">Des expert·es du recrutement à vos côtés</h2>
       <p class="font-body-sm text-body-sm text-secondary max-w-max-width-reading">Une équipe de coachs et de professionnel·les RH qui connaissent les attentes réelles des recruteurs.</p>
     </div>
-    <div class="reveal-up relative max-w-2xl mx-auto w-full bg-surface-container-lowest rounded-2xl shadow-md p-space-lg flex flex-col items-center text-center gap-space-sm" id="equipeCarousel">
+    <div class="reveal-up relative mx-auto w-full" id="equipeCarousel">
       <?php foreach ($equipe as $i => $m): ?>
-      <div class="equipe-slide <?php echo $i === 0 ? 'flex' : 'hidden'; ?> flex-col items-center gap-space-sm" data-slide="<?php echo $i; ?>">
-        <?php if (!empty($m['photo'])): ?>
-        <img src="<?php echo htmlspecialchars($m['photo']); ?>" alt="<?php echo htmlspecialchars($m['nom']); ?>" class="w-32 h-32 rounded-full object-cover shadow-sm">
-        <?php else: ?>
-        <div class="w-32 h-32 rounded-full <?php echo $m['couleur']; ?> text-white flex items-center justify-center font-display-lg text-display-lg-mobile font-bold"><?php echo htmlspecialchars($m['initiales']); ?></div>
-        <?php endif; ?>
-        <p class="font-headline-sm text-headline-sm text-on-surface font-bold"><?php echo htmlspecialchars($m['nom']); ?></p>
-        <p class="font-body-md text-body-md text-primary"><?php echo htmlspecialchars($m['role']); ?></p>
-        <div class="flex flex-wrap justify-center gap-space-2xs">
-          <?php foreach ($m['tags'] as $tag): ?>
-          <span class="font-label-md text-[11px] px-space-sm py-1 rounded-full bg-surface-container text-secondary"><?php echo htmlspecialchars($tag); ?></span>
-          <?php endforeach; ?>
+      <article class="trust-profile equipe-slide <?php echo $i === 0 ? '' : 'hidden'; ?>" data-slide="<?php echo $i; ?>">
+        <div class="trust-portrait" <?php echo !empty($m['photo']) ? 'style="padding:0"' : ''; ?>>
+          <?php if (!empty($m['photo'])): ?>
+          <img src="<?php echo htmlspecialchars($m['photo']); ?>" alt="<?php echo htmlspecialchars($m['nom']); ?>" style="width:100%;height:100%;min-height:320px;object-fit:cover">
+          <?php else: ?>
+          <div class="w-24 h-24 rounded-full <?php echo $m['couleur']; ?> text-white flex items-center justify-center font-display-lg text-display-lg-mobile font-bold"><?php echo htmlspecialchars($m['initiales']); ?></div>
+          <span>Un visage, une approche, une relation.</span>
+          <?php endif; ?>
         </div>
-      </div>
+        <div class="trust-profile-copy">
+          <span class="eyebrow"><?php echo htmlspecialchars(strtoupper($m['role'])); ?></span>
+          <h3><?php echo htmlspecialchars($m['nom']); ?></h3>
+          <p>Spécialités : <?php echo htmlspecialchars(implode(', ', $m['tags'])); ?>.</p>
+          <small>Coach de l'équipe NexRaiz dédiée au Pack Classic.</small>
+        </div>
+      </article>
       <?php endforeach; ?>
-      <div class="flex items-center gap-space-md mt-space-xs">
-        <button type="button" id="equipePrev" aria-label="Expert précédent" class="w-10 h-10 rounded-full bg-surface-container text-on-surface hover:bg-primary-container hover:text-white flex items-center justify-center transition-all"><span class="material-symbols-outlined">arrow_back</span></button>
-        <div class="flex gap-space-2xs" id="equipeDots">
-          <?php foreach ($equipe as $i => $m): ?>
-          <span class="equipe-dot w-2 h-2 rounded-full <?php echo $i === 0 ? 'bg-primary-container' : 'bg-outline-variant'; ?>" data-dot="<?php echo $i; ?>"></span>
-          <?php endforeach; ?>
-        </div>
-        <button type="button" id="equipeNext" aria-label="Expert suivant" class="w-10 h-10 rounded-full bg-primary-container text-white hover:bg-primary flex items-center justify-center transition-all"><span class="material-symbols-outlined">arrow_forward</span></button>
+    </div>
+    <div class="flex items-center justify-center gap-space-md mt-space-sm">
+      <button type="button" id="equipePrev" aria-label="Expert précédent" class="w-10 h-10 rounded-full bg-surface-container text-on-surface hover:bg-primary-container hover:text-white flex items-center justify-center transition-all"><span class="material-symbols-outlined">arrow_back</span></button>
+      <div class="flex gap-space-2xs" id="equipeDots">
+        <?php foreach ($equipe as $i => $m): ?>
+        <span class="equipe-dot w-2 h-2 rounded-full <?php echo $i === 0 ? 'bg-primary-container' : 'bg-outline-variant'; ?>" data-dot="<?php echo $i; ?>"></span>
+        <?php endforeach; ?>
       </div>
+      <button type="button" id="equipeNext" aria-label="Expert suivant" class="w-10 h-10 rounded-full bg-primary-container text-white hover:bg-primary flex items-center justify-center transition-all"><span class="material-symbols-outlined">arrow_forward</span></button>
     </div>
   </div>
 </section>
@@ -424,7 +426,6 @@ main{overflow-x:hidden;}
   function afficherExpert(i) {
     slides.forEach(function (s, j) {
       s.classList.toggle('hidden', j !== i);
-      s.classList.toggle('flex', j === i);
     });
     dots.forEach(function (d, j) {
       d.classList.toggle('bg-primary-container', j === i);
