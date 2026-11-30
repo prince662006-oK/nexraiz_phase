@@ -174,23 +174,49 @@ main{overflow-x:hidden;}
 </section>
 
 <!-- Votre espace Wellbeing -->
-<section class="relative w-full px-gutter-mobile lg:px-gutter-desktop py-space-2xl bg-surface-container-low overflow-hidden">
-  <svg class="hidden sm:block absolute top-6 right-6 lg:right-16 w-28 h-28 text-[#D9A466]/60" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-    <path d="M10 110 Q55 70 110 10" />
-    <path d="M35 85 Q45 70 60 72 Q58 55 72 50" />
-    <path d="M55 65 Q65 50 80 52 Q78 35 92 30" />
-    <path d="M75 45 Q82 33 95 33" />
-    <ellipse cx="60" cy="72" rx="10" ry="5" transform="rotate(-35 60 72)" />
-    <ellipse cx="72" cy="50" rx="9" ry="4.5" transform="rotate(-35 72 50)" />
-    <ellipse cx="92" cy="30" rx="8" ry="4" transform="rotate(-35 92 30)" />
+<section class="relative w-full px-gutter-mobile lg:px-gutter-desktop py-space-xl bg-surface-container-low overflow-hidden">
+  <svg class="hidden sm:block absolute top-4 right-6 lg:right-16 w-24 h-24 text-[#D9A466]" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+    <path d="M12 112 Q50 78 70 48 Q84 26 108 12" stroke-linecap="round" />
+    <path d="M40 90 Q48 78 58 76" stroke-linecap="round" />
+    <path d="M62 66 Q70 56 82 54" stroke-linecap="round" />
+    <g transform="translate(58,74)">
+      <g fill="currentColor" fill-opacity=".85" stroke="none">
+        <ellipse cx="0" cy="-7" rx="3" ry="6" />
+        <ellipse cx="0" cy="-7" rx="3" ry="6" transform="rotate(72)" />
+        <ellipse cx="0" cy="-7" rx="3" ry="6" transform="rotate(144)" />
+        <ellipse cx="0" cy="-7" rx="3" ry="6" transform="rotate(216)" />
+        <ellipse cx="0" cy="-7" rx="3" ry="6" transform="rotate(288)" />
+      </g>
+      <circle r="2.2" fill="#8A6D00" stroke="none" />
+    </g>
+    <g transform="translate(82,52) scale(0.8)">
+      <g fill="currentColor" fill-opacity=".85" stroke="none">
+        <ellipse cx="0" cy="-7" rx="3" ry="6" />
+        <ellipse cx="0" cy="-7" rx="3" ry="6" transform="rotate(72)" />
+        <ellipse cx="0" cy="-7" rx="3" ry="6" transform="rotate(144)" />
+        <ellipse cx="0" cy="-7" rx="3" ry="6" transform="rotate(216)" />
+        <ellipse cx="0" cy="-7" rx="3" ry="6" transform="rotate(288)" />
+      </g>
+      <circle r="2.2" fill="#8A6D00" stroke="none" />
+    </g>
+    <g transform="translate(104,14) scale(0.65)">
+      <g fill="currentColor" fill-opacity=".85" stroke="none">
+        <ellipse cx="0" cy="-7" rx="3" ry="6" />
+        <ellipse cx="0" cy="-7" rx="3" ry="6" transform="rotate(72)" />
+        <ellipse cx="0" cy="-7" rx="3" ry="6" transform="rotate(144)" />
+        <ellipse cx="0" cy="-7" rx="3" ry="6" transform="rotate(216)" />
+        <ellipse cx="0" cy="-7" rx="3" ry="6" transform="rotate(288)" />
+      </g>
+      <circle r="2.2" fill="#8A6D00" stroke="none" />
+    </g>
   </svg>
-  <div class="relative max-w-4xl mx-auto text-center mb-space-xl">
+  <div class="relative max-w-4xl mx-auto text-center mb-space-lg">
     <span class="font-label-md text-label-md uppercase tracking-widest text-tertiary font-bold">Wellbeing</span>
     <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-surface font-bold mt-space-2xs">Un accompagnement complet et personnalisé</h2>
   </div>
-  <div class="relative max-w-max-width-content mx-auto grid grid-cols-1 lg:grid-cols-2 gap-space-lg items-stretch">
+  <div class="relative max-w-max-width-content mx-auto grid grid-cols-1 lg:grid-cols-2 gap-space-md items-stretch">
 
-    <div class="reveal-left bg-gradient-to-br from-[#0B192C] to-[#1E3E62] rounded-2xl p-space-xl flex flex-col gap-space-md">
+    <div class="reveal-left bg-gradient-to-br from-[#0B192C] to-[#1E3E62] rounded-2xl p-space-lg flex flex-col gap-space-sm">
       <span class="inline-flex self-start items-center gap-space-2xs px-space-sm py-1.5 rounded-full bg-tertiary-fixed text-tertiary font-label-md text-label-md font-bold">
         <span class="material-symbols-outlined text-[18px]">spa</span>
         Votre espace Wellbeing
@@ -212,7 +238,7 @@ main{overflow-x:hidden;}
       </a>
     </div>
 
-    <div class="reveal-right bg-[#EEF1FC] rounded-2xl p-space-xl flex flex-col gap-space-md">
+    <div class="reveal-right bg-[#EEF1FC] rounded-2xl p-space-lg flex flex-col gap-space-sm">
       <span class="inline-flex self-start items-center gap-space-2xs px-space-sm py-1.5 rounded-full bg-tertiary-fixed text-tertiary font-label-md text-label-md font-bold">
         <span class="material-symbols-outlined text-[18px]">star</span>
         Nos avantages
