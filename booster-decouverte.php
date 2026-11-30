@@ -105,19 +105,30 @@ main [class*="font-"]{font-family:'Poppins',Arial,sans-serif!important;}
   </div>
   <div class="max-w-6xl mx-auto mt-space-xl">
     <p class="text-center font-label-lg text-label-lg text-[#13203F] font-bold uppercase tracking-wider mb-space-lg">Au cours de votre échange</p>
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+    <div class="relative grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+      <span class="hidden md:flex absolute top-14 left-[31%] text-[#8A6D00] material-symbols-outlined text-[28px]">arrow_forward</span>
+      <span class="hidden md:flex absolute top-14 left-[64%] text-[#8A6D00] material-symbols-outlined text-[28px]">arrow_forward</span>
       <div class="reveal-up bg-white rounded-xl p-space-lg shadow-sm flex flex-col gap-space-xs">
-        <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#FFF4CC] text-[#8A6D00] font-label-lg text-label-lg font-bold">01</span>
+        <div class="flex items-center justify-between">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#FFF4CC] text-[#8A6D00] font-label-lg text-label-lg font-bold">01</span>
+          <span class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-[#EFF4FF] text-[#13203F] shrink-0"><span class="material-symbols-outlined text-[32px]">forum</span></span>
+        </div>
         <h3 class="font-headline-sm text-headline-sm text-[#0B1C30] font-bold mt-space-2xs">Faire le point</h3>
         <p class="font-body-sm text-body-sm text-[#444653]">Clarifier votre situation, vos attentes et votre prochain objectif.</p>
       </div>
       <div class="reveal-up bg-white rounded-xl p-space-lg shadow-sm flex flex-col gap-space-xs" style="transition-delay:90ms">
-        <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#FFF4CC] text-[#8A6D00] font-label-lg text-label-lg font-bold">02</span>
+        <div class="flex items-center justify-between">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#FFF4CC] text-[#8A6D00] font-label-lg text-label-lg font-bold">02</span>
+          <span class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-[#EFF4FF] text-[#13203F] shrink-0"><span class="material-symbols-outlined text-[32px]">adjust</span></span>
+        </div>
         <h3 class="font-headline-sm text-headline-sm text-[#0B1C30] font-bold mt-space-2xs">Affiner votre positionnement</h3>
         <p class="font-body-sm text-body-sm text-[#444653]">Mieux présenter votre parcours et préciser votre direction.</p>
       </div>
       <div class="reveal-up bg-white rounded-xl p-space-lg shadow-sm flex flex-col gap-space-xs" style="transition-delay:180ms">
-        <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#FFF4CC] text-[#8A6D00] font-label-lg text-label-lg font-bold">03</span>
+        <div class="flex items-center justify-between">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#FFF4CC] text-[#8A6D00] font-label-lg text-label-lg font-bold">03</span>
+          <span class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-[#EFF4FF] text-[#13203F] shrink-0"><span class="material-symbols-outlined text-[32px]">assignment_turned_in</span></span>
+        </div>
         <h3 class="font-headline-sm text-headline-sm text-[#0B1C30] font-bold mt-space-2xs">Construire votre plan d'action</h3>
         <p class="font-body-sm text-body-sm text-[#444653]">Définir vos priorités et vos prochaines étapes.</p>
       </div>
