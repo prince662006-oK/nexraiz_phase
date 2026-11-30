@@ -1,14 +1,19 @@
 <?php
 /**
  * NexRaiz — Envoi d'e-mails (best effort).
- * Utilise la fonction mail() native de PHP. Sur un serveur de production,
- * configurez un relais SMTP (sendmail_path dans php.ini, ou un vrai client
- * SMTP type PHPMailer) pour une délivrabilité fiable. En environnement de
- * développement (XAMPP sans SMTP configuré), l'envoi échoue silencieusement
- * et le contenu est tracé dans le journal d'erreurs PHP pour permettre de
- * tester le parcours sans serveur mail réel.
+ * Envoie via SMTP authentifié (boîte dédiée noreply@nexraiz.com, voir
+ * includes/env.local.php : NEXRAIZ_SMTP_HOST/PORT/USER/PASS) quand ces
+ * variables sont définies — bien plus fiable sur hébergement mutualisé que
+ * la fonction mail() native, dont les messages partent silencieusement sans
+ * garantie de remise. Si le SMTP n'est pas configuré (ex. XAMPP local), on
+ * retombe sur mail() : l'envoi échoue alors silencieusement en local et le
+ * contenu est tracé dans le journal d'erreurs PHP pour tester le parcours
+ * sans serveur mail réel.
  */
 require_once __DIR__ . '/../vendor/autoload.php';
+if (is_file(__DIR__ . '/env.local.php')) {
+    require_once __DIR__ . '/env.local.php';
+}
 
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception as PHPMailerException;
@@ -18,8 +23,39 @@ function nx_mail_from(): string
     return getenv('NEXRAIZ_MAIL_FROM') ?: 'no-reply@nexraiz.local';
 }
 
+function nx_smtp_configured(): bool
+{
+    return (bool) getenv('NEXRAIZ_SMTP_HOST') && (bool) getenv('NEXRAIZ_SMTP_USER') && (bool) getenv('NEXRAIZ_SMTP_PASS');
+}
+
 function nx_send_mail(string $to, string $sujet, string $corpsHtml): bool
 {
+    if (nx_smtp_configured()) {
+        $mail = new PHPMailer(true);
+        try {
+            $mail->isSMTP();
+            $mail->Host = getenv('NEXRAIZ_SMTP_HOST');
+            $mail->SMTPAuth = true;
+            $mail->Username = getenv('NEXRAIZ_SMTP_USER');
+            $mail->Password = getenv('NEXRAIZ_SMTP_PASS');
+            $port = (int) (getenv('NEXRAIZ_SMTP_PORT') ?: 587);
+            $mail->Port = $port;
+            $mail->SMTPSecure = $port === 465 ? PHPMailer::ENCRYPTION_SMTPS : PHPMailer::ENCRYPTION_STARTTLS;
+            $mail->CharSet = 'UTF-8';
+            $mail->setFrom(nx_mail_from(), 'NexRaiz');
+            $mail->addAddress($to);
+            $mail->Subject = $sujet;
+            $mail->isHTML(true);
+            $mail->Body = $corpsHtml;
+            $mail->AltBody = strip_tags(str_replace(['<br>', '<br/>', '<br />'], "\n", $corpsHtml));
+            $mail->send();
+            return true;
+        } catch (PHPMailerException $e) {
+            error_log(sprintf('[NexRaiz mail] Échec envoi SMTP à %s — %s — Sujet: %s', $to, $mail->ErrorInfo ?: $e->getMessage(), $sujet));
+            return false;
+        }
+    }
+
     $headers = implode("\r\n", [
         'MIME-Version: 1.0',
         'Content-Type: text/html; charset=UTF-8',
