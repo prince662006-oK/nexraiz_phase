@@ -27,9 +27,16 @@ $temoignages = [
     ['photo' => 'img_well/temoin-3.png', 'nom' => 'Diarra Fatou', 'texte' => "Une expérience incroyable pour retrouver l'équilibre."],
 ];
 
+$faqWellbeing = [
+    ['q' => 'Comment démarrer le Pack Wellbeing ?', 'r' => "Vous commencez par un premier échange pour faire le point sur votre besoin. Vous repartez avec des pistes concrètes et une recommandation sur la suite de l'accompagnement."],
+    ['q' => 'Les outils gratuits remplacent-ils un suivi médical ou psychologique ?', 'r' => "Non. Les tests, podcasts et exercices proposés sont des repères de réflexion et ne remplacent pas un avis médical ou psychologique."],
+    ['q' => 'Puis-je combiner le Pack Wellbeing avec un autre pack NexRaiz ?', 'r' => "Oui, de nombreux candidats combinent le Pack Wellbeing avec un accompagnement carrière. Votre consultant vous aide à articuler les deux."],
+];
+
 render_head('Pack Wellbeing — Découverte', "Le Pack Wellbeing NexRaiz vous accompagne pour réduire le stress, améliorer votre bien-être et retrouver une vie plus sereine, au travail comme dans la vie.");
 render_top_header();
 ?>
+<style>@import url('marquete/style.css');</style>
 <style>
 main{overflow-x:hidden;}
 .reveal-up,.reveal-scale,.reveal-left,.reveal-right{opacity:0;transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1);will-change:opacity,transform;}
@@ -111,24 +118,6 @@ main{overflow-x:hidden;}
 
 <?php render_stepper('wellbeing', 1); ?>
 
-<!-- Avant-goût gratuit : test de stress -->
-<section class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-md">
-  <div class="max-w-max-width-content mx-auto">
-    <div class="reveal-up bg-gradient-to-r from-[#2F6F5E] to-[#163830] rounded-2xl p-space-lg md:p-space-xl flex flex-col md:flex-row md:items-center gap-space-md md:gap-space-lg">
-      <span class="w-14 h-14 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[28px] text-white">quiz</span></span>
-      <div class="flex-1 flex flex-col gap-space-2xs">
-        <span class="inline-flex self-start items-center gap-space-2xs px-space-sm py-1 rounded-full bg-white/15 text-white font-label-md text-[11px] font-bold uppercase tracking-wider">Avant de commencer · Gratuit · Sans inscription</span>
-        <h2 class="font-headline-sm text-headline-sm text-white font-bold">Testez votre niveau de stress en 2 minutes</h2>
-        <p class="font-body-sm text-body-sm text-white/75">Un court auto-diagnostic pour faire le point avant de découvrir votre accompagnement.</p>
-      </div>
-      <a href="wellbeing-quiz-stress.php" class="well-pulse shrink-0 h-12 px-space-lg rounded-xl bg-[#F0A83E] text-[#0B192C] font-label-lg text-label-lg flex items-center justify-center gap-space-2xs shadow-sm hover:opacity-90 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200">
-        <span>Faire le test</span>
-        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-      </a>
-    </div>
-  </div>
-</section>
-
 <!-- Pourquoi choisir le Pack Wellbeing -->
 <section id="contenu" class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-2xl">
   <div class="max-w-max-width-content mx-auto grid grid-cols-1 lg:grid-cols-[0.34fr_1fr] gap-space-2xl items-center">
@@ -155,16 +144,48 @@ main{overflow-x:hidden;}
   </div>
 </section>
 
+<!-- Avant-goût gratuit : test de stress -->
+<section class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-md">
+  <div class="max-w-max-width-content mx-auto">
+    <div class="reveal-up bg-gradient-to-r from-[#2F6F5E] to-[#163830] rounded-2xl p-space-lg md:p-space-xl flex flex-col md:flex-row md:items-center gap-space-md md:gap-space-lg">
+      <span class="w-14 h-14 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[28px] text-white">quiz</span></span>
+      <div class="flex-1 flex flex-col gap-space-2xs">
+        <span class="inline-flex self-start items-center gap-space-2xs px-space-sm py-1 rounded-full bg-white/15 text-white font-label-md text-[11px] font-bold uppercase tracking-wider">Avant de commencer · Gratuit · Sans inscription</span>
+        <h2 class="font-headline-sm text-headline-sm text-white font-bold">Testez votre niveau de stress en 2 minutes</h2>
+        <p class="font-body-sm text-body-sm text-white/75">Un court auto-diagnostic pour faire le point avant de découvrir votre accompagnement.</p>
+      </div>
+      <a href="wellbeing-quiz-stress.php" class="well-pulse shrink-0 h-12 px-space-lg rounded-xl bg-[#F0A83E] text-[#0B192C] font-label-lg text-label-lg flex items-center justify-center gap-space-2xs shadow-sm hover:opacity-90 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200">
+        <span>Faire le test</span>
+        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Ressources gratuites : mini-test, podcast, film -->
+<section class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-xl">
+  <div class="max-w-max-width-content mx-auto flex flex-col gap-space-md">
+    <div class="text-center max-w-2xl mx-auto mb-space-sm">
+      <span class="font-label-md text-label-md uppercase tracking-widest text-primary font-bold">Pour commencer librement</span>
+      <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold mt-space-2xs">Un mini-test, un podcast, un film</h2>
+    </div>
+    <div class="wb-grid" id="pack-mini-resources"></div>
+  </div>
+</section>
+
 <!-- Votre espace Wellbeing -->
 <section class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-2xl bg-surface-container-low">
-  <div class="max-w-max-width-content mx-auto grid grid-cols-1 lg:grid-cols-[1fr_1.05fr_1fr] gap-space-lg items-stretch">
+  <div class="max-w-4xl mx-auto text-center mb-space-xl">
+    <span class="font-label-md text-label-md uppercase tracking-widest text-tertiary font-bold">Wellbeing</span>
+    <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-surface font-bold mt-space-2xs">Un accompagnement complet et personnalisé</h2>
+  </div>
+  <div class="max-w-max-width-content mx-auto grid grid-cols-1 lg:grid-cols-2 gap-space-lg items-stretch">
 
     <div class="reveal-left bg-gradient-to-br from-[#0B192C] to-[#1E3E62] rounded-2xl p-space-xl flex flex-col gap-space-md">
       <span class="inline-flex self-start items-center gap-space-2xs px-space-sm py-1.5 rounded-full bg-tertiary-fixed text-tertiary font-label-md text-label-md font-bold">
         <span class="material-symbols-outlined text-[18px]">dashboard</span>
         Votre espace Wellbeing
       </span>
-      <h3 class="font-headline-sm text-headline-sm text-white font-bold">Un accompagnement complet et personnalisé</h3>
       <p class="font-body-sm text-body-sm text-white/70 leading-relaxed">
         Accédez à votre espace bien-être pour suivre vos progrès, consulter des conseils et profiter de nos ressources exclusives.
       </p>
@@ -180,10 +201,6 @@ main{overflow-x:hidden;}
         <span>Accéder à mon espace</span>
         <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
       </a>
-    </div>
-
-    <div class="reveal-up relative mx-auto max-w-md lg:max-w-none flex items-center justify-center">
-      <img src="img_well/dashboard.png" alt="Espace bien-être NexRaiz sur ordinateur portable" class="well-float w-full h-auto drop-shadow-2xl">
     </div>
 
     <div class="reveal-right bg-[#EEF1FC] rounded-2xl p-space-xl flex flex-col gap-space-md">
@@ -241,6 +258,28 @@ main{overflow-x:hidden;}
   </div>
 </section>
 
+<div id="wb-coach-section"></div>
+
+<!-- FAQ -->
+<section class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-2xl bg-surface-container-low">
+  <div class="max-w-3xl mx-auto flex flex-col gap-space-sm">
+    <h3 class="font-headline-md text-headline-md text-on-surface font-bold text-center mb-space-sm">Questions fréquentes</h3>
+    <div class="flex flex-col gap-space-sm" id="wbFaqAccordion">
+      <?php foreach ($faqWellbeing as $i => $item): ?>
+      <div class="reveal-up accordion-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-300" style="transition-delay:<?php echo $i * 80; ?>ms">
+        <button type="button" class="accordion-trigger w-full flex items-center gap-space-sm p-space-md text-left">
+          <span class="flex-1 font-label-lg text-label-lg text-on-surface font-bold"><?php echo htmlspecialchars($item['q']); ?></span>
+          <span class="material-symbols-outlined text-[20px] text-secondary accordion-chevron transition-transform">expand_more</span>
+        </button>
+        <div class="accordion-panel px-space-md pb-space-md" style="display:none">
+          <p class="font-body-sm text-body-sm text-secondary leading-relaxed"><?php echo htmlspecialchars($item['r']); ?></p>
+        </div>
+      </div>
+      <?php endforeach; ?>
+    </div>
+  </div>
+</section>
+
 <!-- CTA finale -->
 <section class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-2xl">
   <div class="max-w-max-width-content mx-auto relative rounded-2xl overflow-hidden bg-gradient-to-r from-[#0B192C] to-[#1E3E62] min-h-[12rem]">
@@ -278,7 +317,31 @@ main{overflow-x:hidden;}
   } else {
     cibles.forEach(function (el) { el.classList.add('is-visible'); });
   }
+
+  document.querySelectorAll('#wbFaqAccordion .accordion-trigger').forEach(function (trigger) {
+    var panel = trigger.nextElementSibling;
+    var chevron = trigger.querySelector('.accordion-chevron');
+    trigger.addEventListener('click', function () {
+      var isOpen = panel.style.display === 'block';
+      panel.style.display = isOpen ? 'none' : 'block';
+      chevron.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(180deg)';
+    });
+  });
 })();
+</script>
+
+<dialog id="modal">
+  <button class="close" onclick="modal.close()" aria-label="Fermer">×</button>
+  <div id="modalBody"></div>
+</dialog>
+<script src="marquete/pack-journey.js"></script>
+<script src="marquete/wellbeing-journey.js"></script>
+<script>
+document.getElementById('pack-mini-resources').innerHTML =
+  resourceCard('AUTOÉVALUATION', '2 minutes', wbAssessment[0].title, 'Un court test pour faire le point sur votre équilibre actuel.', 'wbAssess(0)', 'Commencer') +
+  resourceCard('PODCAST · 2 VOIX', 'Environ 2 minutes', wbScripts[0].title, 'Une capsule audio, voix féminine ou masculine, avec transcription.', 'wbAudio(0)', 'Écouter') +
+  resourceCard('FILM ANIMÉ AVEC SON', 'Lecture continue', filmCatalog[3].title, 'Une histoire fictive pour illustrer un premier pas.', 'playFilm(3)', 'Regarder le film');
+document.getElementById('wb-coach-section').innerHTML = coachSection(3);
 </script>
 
 <?php render_footer(); ?>
