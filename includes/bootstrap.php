@@ -46,7 +46,8 @@ const PACK_JOURNEYS = [
         5 => ['label' => 'Prise de rendez-vous', 'url' => 'classic-rendez-vous.php'],
         6 => ['label' => 'Consentement et confidentialité', 'url' => 'classic-consentement.php'],
         7 => ['label' => 'Paiement', 'url' => 'classic-paiement.php'],
-        8 => ['label' => 'Tableau de bord candidat', 'url' => 'classic-tableau-bord.php'],
+        8 => ['label' => 'Confirmation', 'url' => 'classic-confirmation.php'],
+        9 => ['label' => 'Tableau de bord candidat', 'url' => 'classic-tableau-bord.php'],
     ],
     'wellbeing' => [
         1 => ['label' => 'Découverte du Pack Wellbeing', 'url' => 'wellbeing-decouverte.php'],
@@ -642,7 +643,7 @@ function render_footer(): void
     <div class="grid grid-cols-2 md:grid-cols-5 gap-space-lg">
       <div class="col-span-2 md:col-span-1 flex flex-col gap-space-xs">
         <span class="flex items-center gap-1.5">
-          <span class="inline-flex bg-white rounded-lg px-2 py-1"><img src="uploads/LOGO0.png" alt="NexRaiz" class="h-9 w-auto"></span>
+          <img src="marquete/logo-white.png" alt="NexRaiz" class="h-9 w-auto">
         </span>
         <p class="font-body-sm text-body-sm text-surface-container-high/80 leading-relaxed">NexRaiz accompagne les professionnels à chaque étape de leur évolution pour développer leur potentiel et construire un avenir qui leur ressemble.</p>
       </div>

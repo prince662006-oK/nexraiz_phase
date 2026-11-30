@@ -203,7 +203,7 @@ render_stepper('assistance', 6);
         </div>
         <div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
           <div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary mt-0.5">support_agent</span><div><p class="font-label-md text-label-md text-on-surface font-semibold">Besoin d'aide ?</p><p class="font-body-sm text-[11px] text-secondary">Contactez-nous via le chat ou par email à support@nexraiz.com</p></div></div>
-          <div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary mt-0.5">verified</span><div><p class="font-label-md text-label-md text-on-surface font-semibold">Satisfait ou remboursé</p><p class="font-body-sm text-[11px] text-secondary">Annulation possible jusqu'à 24h avant votre rendez-vous.</p></div></div>
+          <div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary mt-0.5">event_busy</span><div><p class="font-label-md text-label-md text-on-surface font-semibold">Report ou annulation</p><p class="font-body-sm text-[11px] text-secondary">Gratuit jusqu'à 24h avant votre rendez-vous. Aucun remboursement après paiement.</p></div></div>
           <div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-[18px] text-primary mt-0.5">person</span><div><p class="font-label-md text-label-md text-on-surface font-semibold">Accompagnement humain</p><p class="font-body-sm text-[11px] text-secondary">Nos experts sont là pour vous accompagner à chaque étape.</p></div></div>
         </div>
       </div>
