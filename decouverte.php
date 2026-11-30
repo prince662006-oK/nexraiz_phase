@@ -346,47 +346,6 @@ main{overflow-x:hidden;}
   </div>
 </section>
 
-<!-- CTA finale -->
-<section class="w-full bg-[#13203F] text-white relative overflow-hidden">
-  <div class="absolute right-0 top-0 w-96 h-full bg-[#2563EB]/30 pointer-events-none transform skew-x-12"></div>
-  <div class="max-w-max-width-content mx-auto px-gutter-mobile lg:px-gutter-desktop py-space-2xl relative z-10">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
-      <div class="lg:col-span-7 reveal-left flex flex-col items-start">
-        <span class="font-label-md text-label-md text-[#93C5FD] uppercase tracking-wider font-bold">Contact & écoute confidentielle</span>
-        <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:text-display-lg font-bold tracking-tight text-white mt-space-2xs">
-          Parler de ce que vous vivez, c'est déjà reprendre la main.
-        </h2>
-        <p class="font-body-lg text-body-lg text-white/75 mt-space-sm max-w-xl leading-relaxed text-justify">
-          Un premier échange confidentiel pour faire le point, à votre rythme. [Engagement NexRaiz à définir, par exemple : un premier retour sous 48 h ouvrées]
-        </p>
-        <div class="mt-space-lg flex flex-wrap gap-space-sm">
-          <a href="<?php echo htmlspecialchars(step_url(2, 'assistance')); ?>" class="h-12 px-space-lg rounded-lg bg-white text-[#13203F] font-label-lg text-label-lg flex items-center justify-center gap-space-2xs shadow-sm hover:opacity-90 hover:-translate-y-0.5 transition-all duration-200">
-            <span>Je fais le premier pas</span>
-            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-          </a>
-          <a href="comment-ca-marche.php" class="h-12 px-space-lg rounded-lg border border-white/40 text-white font-label-lg text-label-lg flex items-center justify-center gap-space-2xs hover:bg-white/10 transition-colors">
-            Voir le déroulement du pack
-          </a>
-        </div>
-        <div class="flex items-center gap-space-md mt-space-md text-white/80 font-body-sm text-body-sm">
-          <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-[#93C5FD]">lock</span>Confidentialité absolue garantie</span>
-          <span>•</span>
-          <span>Paiement sécurisé · Carte bancaire, Mobile Money ou virement</span>
-        </div>
-      </div>
-      <div class="lg:col-span-5 reveal-right flex justify-center lg:justify-end mt-space-lg lg:mt-0">
-        <div class="relative w-full max-w-sm rounded-2xl overflow-hidden shadow-2xl bg-white/5 aspect-[4/5] flex flex-col items-center justify-center gap-space-md border border-white/10">
-          <div class="absolute -right-10 -top-10 w-40 h-40 rounded-full bg-[#2563EB]/15 blur-2xl"></div>
-          <div class="absolute -left-10 -bottom-10 w-40 h-40 rounded-full bg-[#2563EB]/30 blur-2xl"></div>
-          <span class="relative w-20 h-20 rounded-full bg-white/10 flex items-center justify-center"><span class="material-symbols-outlined text-[40px] text-[#93C5FD]">favorite</span></span>
-          <p class="relative font-title-md text-title-md font-bold text-white text-center px-space-lg">Pack Assistance RH — NexRaiz</p>
-          <p class="relative font-body-sm text-body-sm text-white/70">Raiz People, Raiz Teams</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <script>
 (function () {
   var cibles = document.querySelectorAll('.reveal-up, .reveal-scale, .reveal-left, .reveal-right');
