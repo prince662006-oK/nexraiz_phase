@@ -62,14 +62,14 @@ main{overflow-x:hidden;}
 @keyframes classic-float{0%,100%{transform:translateY(0);}50%{transform:translateY(-8px);}}
 .classic-float{animation:classic-float 4.5s ease-in-out infinite;}
 @media (prefers-reduced-motion:reduce){.classic-pulse-dot,.classic-float{animation:none;}}
-#equipeCarousel .trust-profile{max-width:620px;margin:0 auto;grid-template-columns:120px 1fr;align-items:center;}
-#equipeCarousel .trust-portrait{min-height:0;height:120px;padding:10px;gap:8px;}
+#equipeCarousel .trust-profile{grid-template-columns:100px 1fr;align-items:center;height:100%;}
+#equipeCarousel .trust-portrait{min-height:0;height:100px;padding:8px;gap:8px;}
 #equipeCarousel .trust-portrait svg,#equipeCarousel .trust-portrait span{display:none;}
-#equipeCarousel .trust-profile-copy{padding:20px;}
-#equipeCarousel .trust-profile-copy h3{font-size:20px;margin:6px 0;}
-#equipeCarousel .trust-profile-copy p{font-size:14px;margin:0;}
-#equipeCarousel .trust-profile-copy small{font-size:11px;margin-top:8px;}
-@media(max-width:480px){#equipeCarousel .trust-profile{grid-template-columns:1fr;}#equipeCarousel .trust-portrait{height:140px;}}
+#equipeCarousel .trust-profile-copy{padding:16px;}
+#equipeCarousel .trust-profile-copy h3{font-size:18px;margin:4px 0;}
+#equipeCarousel .trust-profile-copy p{font-size:13px;margin:0;}
+#equipeCarousel .trust-profile-copy small{font-size:11px;margin-top:6px;}
+@media(max-width:768px){#equipeCarousel .trust-profile{grid-template-columns:110px 1fr;}#equipeCarousel .trust-portrait{height:140px;}}
 </style>
 <main class="flex flex-col relative w-full pt-16 pb-space-4xl md:pb-space-2xl bg-surface">
 
@@ -325,9 +325,9 @@ main{overflow-x:hidden;}
       <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-surface font-bold">Des expert·es du recrutement à vos côtés</h2>
       <p class="font-body-sm text-body-sm text-secondary max-w-max-width-reading">Une équipe de coachs et de professionnel·les RH qui connaissent les attentes réelles des recruteurs.</p>
     </div>
-    <div class="reveal-up relative mx-auto w-full" id="equipeCarousel">
+    <div class="reveal-up grid grid-cols-1 md:grid-cols-3 gap-space-md" id="equipeCarousel">
       <?php foreach ($equipe as $i => $m): ?>
-      <article class="trust-profile equipe-slide <?php echo $i === 0 ? '' : 'hidden'; ?>" data-slide="<?php echo $i; ?>">
+      <article class="trust-profile equipe-slide" data-slide="<?php echo $i; ?>">
         <div class="trust-portrait" <?php echo !empty($m['photo']) ? 'style="padding:0"' : ''; ?>>
           <?php if (!empty($m['photo'])): ?>
           <img src="<?php echo htmlspecialchars($m['photo']); ?>" alt="<?php echo htmlspecialchars($m['nom']); ?>" style="width:100%;height:100%;min-height:320px;object-fit:cover">
@@ -344,15 +344,6 @@ main{overflow-x:hidden;}
         </div>
       </article>
       <?php endforeach; ?>
-    </div>
-    <div class="flex items-center justify-center gap-space-md mt-space-sm">
-      <button type="button" id="equipePrev" aria-label="Expert précédent" class="w-10 h-10 rounded-full bg-surface-container text-on-surface hover:bg-primary-container hover:text-white flex items-center justify-center transition-all"><span class="material-symbols-outlined">arrow_back</span></button>
-      <div class="flex gap-space-2xs" id="equipeDots">
-        <?php foreach ($equipe as $i => $m): ?>
-        <span class="equipe-dot w-2 h-2 rounded-full <?php echo $i === 0 ? 'bg-primary-container' : 'bg-outline-variant'; ?>" data-dot="<?php echo $i; ?>"></span>
-        <?php endforeach; ?>
-      </div>
-      <button type="button" id="equipeNext" aria-label="Expert suivant" class="w-10 h-10 rounded-full bg-primary-container text-white hover:bg-primary flex items-center justify-center transition-all"><span class="material-symbols-outlined">arrow_forward</span></button>
     </div>
   </div>
 </section>
@@ -425,28 +416,6 @@ main{overflow-x:hidden;}
     cibles.forEach(function (el) { observateur.observe(el); });
   } else {
     cibles.forEach(function (el) { el.classList.add('is-visible'); });
-  }
-
-  // --- Carrousel experts ---
-  var slides = document.querySelectorAll('#equipeCarousel .equipe-slide');
-  var dots = document.querySelectorAll('#equipeCarousel .equipe-dot');
-  var indexEquipe = 0;
-  function afficherExpert(i) {
-    slides.forEach(function (s, j) {
-      s.classList.toggle('hidden', j !== i);
-    });
-    dots.forEach(function (d, j) {
-      d.classList.toggle('bg-primary-container', j === i);
-      d.classList.toggle('bg-outline-variant', j !== i);
-    });
-    indexEquipe = i;
-  }
-  var equipePrev = document.getElementById('equipePrev');
-  var equipeNext = document.getElementById('equipeNext');
-  if (equipePrev && slides.length) {
-    equipePrev.addEventListener('click', function () { afficherExpert((indexEquipe - 1 + slides.length) % slides.length); });
-    equipeNext.addEventListener('click', function () { afficherExpert((indexEquipe + 1) % slides.length); });
-    dots.forEach(function (d, j) { d.addEventListener('click', function () { afficherExpert(j); }); });
   }
 
   // --- FAQ ---
