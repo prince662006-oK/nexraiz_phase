@@ -46,6 +46,7 @@ $temoignages = [
 render_head('Pack Assistance RH — Découverte', "Le Pack Assistance RH NexRaiz vous écoute, vous rassure et vous guide pas à pas face à une difficulté professionnelle, en toute confidentialité.");
 render_top_header();
 ?>
+<style>@import url('marquete/style.css');</style>
 <style>
 main{overflow-x:hidden;}
 .reveal-up,.reveal-scale,.reveal-left,.reveal-right{opacity:0;transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1);will-change:opacity,transform;}
@@ -81,25 +82,25 @@ main{overflow-x:hidden;}
 </section>
 
 <!-- HERO -->
-<section class="relative w-full overflow-hidden bg-[#13203F] text-white">
-  <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-[#2563EB]/40 blur-3xl pointer-events-none"></div>
-  <div class="absolute -left-20 bottom-0 w-80 h-80 rounded-full bg-[#2563EB]/10 blur-2xl pointer-events-none"></div>
+<section class="relative w-full overflow-hidden bg-[#F2F6FF] text-[#0B1C30]">
+  <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-[#2563EB]/15 blur-3xl pointer-events-none"></div>
+  <div class="absolute -left-20 bottom-0 w-80 h-80 rounded-full bg-[#93C5FD]/25 blur-2xl pointer-events-none"></div>
   <div class="relative z-10 max-w-max-width-content mx-auto px-gutter-mobile lg:px-gutter-desktop pt-space-xl pb-space-2xl">
-    <nav aria-label="Fil d'ariane" class="reveal-up is-visible flex items-center gap-space-2xs font-body-sm text-body-sm text-white/60 flex-wrap pb-space-md">
-      <a href="index.php#accompagnements" class="hover:text-white transition-colors">Nos Packs</a>
-      <span class="material-symbols-outlined text-[16px] text-white/30">chevron_right</span>
-      <span class="text-white font-semibold">Pack Assistance RH</span>
+    <nav aria-label="Fil d'ariane" class="reveal-up is-visible flex items-center gap-space-2xs font-body-sm text-body-sm text-[#444653] flex-wrap pb-space-md">
+      <a href="index.php#accompagnements" class="hover:text-[#13203F] transition-colors">Nos Packs</a>
+      <span class="material-symbols-outlined text-[16px] text-[#444653]/40">chevron_right</span>
+      <span class="text-[#0B1C30] font-semibold">Pack Assistance RH</span>
     </nav>
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
       <div class="lg:col-span-7 reveal-left is-visible flex flex-col items-start gap-space-md">
-        <div class="inline-flex items-center gap-space-xs px-space-sm py-1.5 rounded-full bg-white/10 backdrop-blur-md">
+        <div class="inline-flex items-center gap-space-xs px-space-sm py-1.5 rounded-full bg-white shadow-sm">
           <span class="w-2 h-2 rounded-full bg-[#2563EB]"></span>
-          <span class="font-label-md text-[11px] tracking-wide text-white/90 uppercase">Pack Assistance RH · NexRaiz</span>
+          <span class="font-label-md text-[11px] tracking-wide text-[#13203F]/90 uppercase">Pack Assistance RH · NexRaiz</span>
         </div>
-        <h1 class="font-headline-xl-mobile text-headline-xl-mobile md:font-display-lg md:text-display-lg text-white font-bold tracking-tight leading-[1.1]">
-          Une difficulté au travail ?<br>Vous n'avez pas à l'affronter <span class="text-[#93C5FD]">seul·e</span>.
+        <h1 class="font-headline-xl-mobile text-headline-xl-mobile md:font-display-lg md:text-display-lg text-[#0B1C30] font-bold tracking-tight leading-[1.1]">
+          Une difficulté au travail ?<br>Vous n'avez pas à l'affronter <span class="text-[#2563EB]">seul·e</span>.
         </h1>
-        <p class="font-body-md text-body-md md:font-body-lg md:text-body-lg text-white/75 max-w-2xl leading-relaxed">
+        <p class="font-body-md text-body-md md:font-body-lg md:text-body-lg text-[#444653] max-w-2xl leading-relaxed text-justify">
           NexRaiz vous écoute, vous aide à y voir clair et vous guide pas à pas face à une situation professionnelle sensible : négociation, conflit, harcèlement présumé ou licenciement contesté — en toute confidentialité.
         </p>
 
@@ -116,7 +117,7 @@ main{overflow-x:hidden;}
           </a>
         </div>
 
-        <div class="pt-space-sm flex flex-wrap items-center gap-space-lg text-white/80 font-body-sm text-[13px]">
+        <div class="pt-space-sm flex flex-wrap items-center gap-space-lg text-[#444653] font-body-sm text-[13px]">
           <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[#2563EB] text-[18px]">lock</span>100 % confidentiel</span>
           <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[#2563EB] text-[18px]">spa</span>Écoute sans jugement</span>
           <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[#2563EB] text-[18px]">verified_user</span>Conforme au RGPD</span>
@@ -125,9 +126,9 @@ main{overflow-x:hidden;}
 
       <div class="lg:col-span-5 reveal-right is-visible relative mt-space-md lg:mt-0 flex justify-center lg:justify-end">
         <div class="relative w-full max-w-lg aspect-[4/3]">
-          <div class="pa-photo-tile absolute inset-0 rounded-2xl overflow-hidden shadow-2xl bg-white/5">
+          <div class="pa-photo-tile absolute inset-0 rounded-2xl overflow-hidden shadow-xl bg-white">
             <img src="img1_assistance/high_end_corporate_professional_photography_two_cheerful_colleagues_or_career.png" alt="Échange entre une conseillère NexRaiz et une personne accompagnée" class="w-full h-full object-cover">
-            <div class="absolute inset-0 bg-gradient-to-t from-[#13203F]/50 via-transparent to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#13203F]/20 via-transparent to-transparent"></div>
           </div>
           <div class="absolute -bottom-6 -left-4 sm:left-4 bg-white text-[#0B1C30] p-space-md rounded-xl shadow-[0_12px_32px_rgba(11,28,48,0.25)] max-w-xs flex items-center gap-space-sm z-20">
             <div class="w-12 h-12 rounded-lg bg-[#EFF4FF] flex items-center justify-center text-[#13203F] shrink-0">
@@ -146,33 +147,6 @@ main{overflow-x:hidden;}
 
 <?php render_stepper('assistance', 1); ?>
 
-<!-- Module d'orientation rapide -->
-<section class="relative z-30 max-w-6xl mx-auto px-gutter-mobile lg:px-gutter-desktop pt-space-lg pb-space-sm w-full">
-  <div class="reveal-up is-visible bg-white rounded-2xl p-space-lg shadow-[0_10px_35px_rgba(11,28,48,0.1)]">
-    <div class="mb-space-sm text-center">
-      <h2 class="font-headline-sm text-headline-sm text-[#0B1C30] font-bold">Dites-nous en quelques mots ce qui vous amène</h2>
-      <p class="font-body-sm text-body-sm text-[#444653] mt-1">Nous vous mettons en relation avec le bon conseiller, rapidement et en toute confidentialité.</p>
-    </div>
-    <form class="mt-space-md grid grid-cols-1 md:grid-cols-12 gap-space-sm items-center" onsubmit="event.preventDefault(); window.location.href='<?php echo htmlspecialchars(step_url(2, 'assistance')); ?>';">
-      <div class="md:col-span-9 relative">
-        <span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-[#444653] text-[20px]">search</span>
-        <input class="w-full h-12 pl-11 pr-4 rounded-lg bg-[#F8F9FF] text-[#0B1C30] placeholder:text-[#444653] font-body-md text-body-md focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#13203F] transition-all" placeholder="Décrivez votre situation en quelques mots..." type="text">
-      </div>
-      <div class="md:col-span-3">
-        <button type="submit" class="w-full h-12 rounded-lg bg-[#13203F] hover:bg-[#2563EB] text-white font-label-lg text-label-lg transition-colors flex items-center justify-center gap-space-xs shadow-md">
-          <span>Être orienté·e</span>
-        </button>
-      </div>
-    </form>
-    <div class="mt-space-md pt-space-sm flex flex-wrap items-center justify-center gap-space-xs text-body-sm text-[#444653]">
-      <span class="font-label-sm text-[11px] text-[#0B1C30] font-bold mr-1">Situations fréquentes :</span>
-      <?php foreach ($situations as $s): ?>
-      <span class="px-2.5 py-1 rounded-full bg-[#EFF4FF] text-[#0B1C30] font-body-sm text-[12px]"><?php echo htmlspecialchars($s['label']); ?></span>
-      <?php endforeach; ?>
-    </div>
-  </div>
-</section>
-
 <!-- 3 Piliers -->
 <section class="w-full max-w-max-width-content mx-auto px-gutter-mobile lg:px-gutter-desktop py-space-2xl">
   <div class="text-center max-w-3xl mx-auto mb-space-xl">
@@ -190,7 +164,7 @@ main{overflow-x:hidden;}
           <span class="material-symbols-outlined text-[30px]"><?php echo $p['icone']; ?></span>
         </div>
         <h3 class="font-headline-sm text-headline-sm text-white font-bold mb-space-sm"><?php echo htmlspecialchars($p['titre']); ?></h3>
-        <p class="font-body-md text-body-md text-white/80 leading-relaxed"><?php echo htmlspecialchars($p['texte']); ?></p>
+        <p class="font-body-md text-body-md text-white/80 leading-relaxed text-justify"><?php echo htmlspecialchars($p['texte']); ?></p>
       </div>
       <div class="pt-space-lg">
         <span class="inline-flex items-center gap-1 font-label-md text-label-md text-[#93C5FD] font-semibold group-hover:translate-x-1 transition-transform">
@@ -202,31 +176,28 @@ main{overflow-x:hidden;}
   </div>
 </section>
 
-<!-- Bloc audience 1 : salarié·e -->
+<!-- Comment se déroule l'accompagnement -->
 <section class="w-full bg-[#EFF4FF] py-space-2xl">
   <div class="max-w-max-width-content mx-auto px-gutter-mobile lg:px-gutter-desktop">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
-      <div class="lg:col-span-6 order-2 lg:order-1 reveal-left flex flex-col items-start gap-space-md">
-        <span class="font-label-md text-label-md text-[#13203F] uppercase font-bold tracking-wider">Vous vivez une situation difficile</span>
-        <h2 class="font-headline-lg text-headline-lg text-[#0B1C30] font-bold tracking-tight">Reprenez la main sur votre situation</h2>
-        <p class="font-body-lg text-body-lg text-[#444653] leading-relaxed">
-          Un changement ou une difficulté au travail ne doit jamais être subi seul·e. Que vous viviez une négociation délicate, un conflit, une rupture conventionnelle ou un licenciement contesté, un consultant NexRaiz vous aide à construire un plan d'action clair et confidentiel.
-        </p>
-        <ul class="flex flex-col gap-space-xs font-body-md text-body-md text-[#0B1C30] py-space-2xs">
-          <li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[#2563EB] text-[18px]">check_circle</span>Diagnostic de votre situation et de vos options</li>
-          <li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[#2563EB] text-[18px]">check_circle</span>Préparation de vos échanges et de vos documents</li>
-          <li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[#2563EB] text-[18px]">check_circle</span>Orientation vers un professionnel si nécessaire</li>
-        </ul>
-        <a href="<?php echo htmlspecialchars(step_url(2, 'assistance')); ?>" class="mt-space-2xs inline-flex items-center gap-space-xs px-space-md py-3 rounded-lg bg-[#13203F] hover:bg-[#2563EB] text-white font-label-lg text-label-lg transition-colors shadow-md">
-          <span>Commencer ma demande</span>
-          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-        </a>
-      </div>
-      <div class="lg:col-span-6 order-1 lg:order-2 reveal-right">
-        <div class="relative rounded-2xl overflow-hidden shadow-xl aspect-[16/10] bg-white">
-          <img src="img1_assistance/corporate_coaching_and_career_transition_photography_a_professional_career.png" alt="Consultant NexRaiz accompagnant une personne dans sa situation professionnelle" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+    <div class="text-center max-w-3xl mx-auto mb-space-xl">
+      <span class="font-label-md text-label-md text-[#2563EB] uppercase font-bold">Comment se déroule l'accompagnement</span>
+      <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-[#0B1C30] font-bold mt-2">Un parcours en 4 étapes</h2>
+    </div>
+    <div class="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+      <div class="hidden lg:block absolute top-10 left-[12%] right-[12%] h-0 border-t-2 border-dashed border-[#2563EB]/25"></div>
+      <?php
+      $degradesEtapes = ['from-[#2563EB] to-[#13203F]', 'from-[#60A5FA] to-[#2563EB]', 'from-[#13203F] to-[#0B192C]', 'from-[#2563EB] to-[#1E3650]'];
+      foreach ($etapesAccompagnement as $i => $e):
+      ?>
+      <div class="reveal-up group relative bg-white rounded-2xl p-space-lg pt-space-xl shadow-[0_4px_20px_rgba(11,28,48,0.07)] hover:shadow-[0_16px_36px_rgba(11,28,48,0.14)] hover:-translate-y-2 transition-all duration-300 flex flex-col items-center text-center gap-space-sm" style="transition-delay:<?php echo $i * 90; ?>ms">
+        <span class="absolute -top-6 w-12 h-12 rounded-full bg-white shadow-md flex items-center justify-center font-headline-sm text-headline-sm font-bold text-[#13203F] border-2 border-[#EFF4FF] z-10"><?php echo $i + 1; ?></span>
+        <div class="relative w-20 h-20 rounded-2xl bg-gradient-to-br <?php echo $degradesEtapes[$i % count($degradesEtapes)]; ?> flex items-center justify-center text-white shadow-lg group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300">
+          <span class="material-symbols-outlined text-[40px]"><?php echo $e['icone']; ?></span>
         </div>
+        <h3 class="font-label-lg text-label-lg text-[#0B1C30] font-bold pt-space-2xs"><?php echo htmlspecialchars($e['titre']); ?></h3>
+        <p class="font-body-sm text-body-sm text-[#444653] leading-relaxed text-justify"><?php echo htmlspecialchars($e['texte']); ?></p>
       </div>
+      <?php endforeach; ?>
     </div>
   </div>
 </section>
@@ -243,7 +214,7 @@ main{overflow-x:hidden;}
       <div class="lg:col-span-6 reveal-right flex flex-col items-start gap-space-md">
         <span class="font-label-md text-label-md text-[#2563EB] uppercase font-bold tracking-wider">Managers & Ressources Humaines</span>
         <h2 class="font-headline-lg text-headline-lg text-[#0B1C30] font-bold tracking-tight">Orientez un collaborateur en toute sérénité</h2>
-        <p class="font-body-lg text-body-lg text-[#444653] leading-relaxed">
+        <p class="font-body-lg text-body-lg text-[#444653] leading-relaxed text-justify">
           Vous accompagnez une équipe ou un collaborateur qui traverse une période difficile ? NexRaiz propose un espace d'écoute confidentiel, indépendant de la ligne hiérarchique, pour l'aider à avancer — sans jamais partager le contenu des échanges sans accord.
         </p>
         <ul class="flex flex-col gap-space-xs font-body-md text-body-md text-[#0B1C30] py-space-2xs">
@@ -290,42 +261,27 @@ main{overflow-x:hidden;}
       <div class="lg:col-span-7 p-space-lg lg:p-space-xl flex flex-col items-start">
         <span class="font-label-md text-label-md text-[#2563EB] uppercase font-bold tracking-wide">Carnet « Journal des faits »</span>
         <h2 class="font-headline-lg text-headline-lg text-[#0B1C30] font-bold mt-space-2xs">Gardez une trace claire de ce que vous vivez</h2>
-        <p class="font-body-md text-body-md text-[#444653] mt-space-sm max-w-xl leading-relaxed">
+        <p class="font-body-md text-body-md text-[#444653] mt-space-sm max-w-xl leading-relaxed text-justify">
           Un support simple pour noter dates, faits et témoins au fur et à mesure — utile pour y voir clair, et pour préparer votre dossier si vous décidez d'aller plus loin.
         </p>
-        <a href="ressources-assistance/journal-des-faits.pdf" download class="mt-space-lg inline-flex items-center gap-space-xs h-12 px-space-lg rounded-lg bg-[#2563EB] hover:bg-[#1d4ed8] text-white font-label-lg text-label-lg transition-colors shadow-md">
+        <a href="ressources-assistance/journal-des-faits.docx" download class="mt-space-lg inline-flex items-center gap-space-xs h-12 px-space-lg rounded-lg bg-[#2563EB] hover:bg-[#1d4ed8] text-white font-label-lg text-label-lg transition-colors shadow-md">
           <span class="material-symbols-outlined text-[18px]">download</span>
-          <span>Télécharger gratuitement</span>
+          <span>Télécharger gratuitement (Word)</span>
         </a>
-        <p class="font-body-sm text-body-sm text-[#444653] mt-space-sm">Téléchargement direct, sans inscription.</p>
+        <p class="font-body-sm text-body-sm text-[#444653] mt-space-sm">Document Word à remplir · téléchargement direct, sans inscription.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Comment se déroule l'accompagnement -->
-<section class="w-full bg-[#EFF4FF] py-space-2xl">
+<!-- Ressources gratuites : mini-test, podcast, film -->
+<section class="w-full bg-white py-space-2xl">
   <div class="max-w-max-width-content mx-auto px-gutter-mobile lg:px-gutter-desktop">
     <div class="text-center max-w-3xl mx-auto mb-space-xl">
-      <span class="font-label-md text-label-md text-[#2563EB] uppercase font-bold">Comment se déroule l'accompagnement</span>
-      <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-[#0B1C30] font-bold mt-2">Un parcours en 4 étapes</h2>
+      <span class="font-label-md text-label-md text-[#2563EB] uppercase font-bold">Pour commencer librement</span>
+      <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-[#0B1C30] font-bold mt-2">Un mini-test, un podcast, un film</h2>
     </div>
-    <div class="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-lg">
-      <div class="hidden lg:block absolute top-10 left-[12%] right-[12%] h-0 border-t-2 border-dashed border-[#2563EB]/25"></div>
-      <?php
-      $degradesEtapes = ['from-[#2563EB] to-[#13203F]', 'from-[#60A5FA] to-[#2563EB]', 'from-[#13203F] to-[#0B192C]', 'from-[#2563EB] to-[#1E3650]'];
-      foreach ($etapesAccompagnement as $i => $e):
-      ?>
-      <div class="reveal-up group relative bg-white rounded-2xl p-space-lg pt-space-xl shadow-[0_4px_20px_rgba(11,28,48,0.07)] hover:shadow-[0_16px_36px_rgba(11,28,48,0.14)] hover:-translate-y-2 transition-all duration-300 flex flex-col items-center text-center gap-space-sm" style="transition-delay:<?php echo $i * 90; ?>ms">
-        <span class="absolute -top-6 w-12 h-12 rounded-full bg-white shadow-md flex items-center justify-center font-headline-sm text-headline-sm font-bold text-[#13203F] border-2 border-[#EFF4FF] z-10"><?php echo $i + 1; ?></span>
-        <div class="relative w-20 h-20 rounded-2xl bg-gradient-to-br <?php echo $degradesEtapes[$i % count($degradesEtapes)]; ?> flex items-center justify-center text-white shadow-lg group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300">
-          <span class="material-symbols-outlined text-[40px]"><?php echo $e['icone']; ?></span>
-        </div>
-        <h3 class="font-label-lg text-label-lg text-[#0B1C30] font-bold pt-space-2xs"><?php echo htmlspecialchars($e['titre']); ?></h3>
-        <p class="font-body-sm text-body-sm text-[#444653] leading-relaxed"><?php echo htmlspecialchars($e['texte']); ?></p>
-      </div>
-      <?php endforeach; ?>
-    </div>
+    <div class="wb-grid" id="pack-mini-resources"></div>
   </div>
 </section>
 
@@ -336,18 +292,18 @@ main{overflow-x:hidden;}
   <div class="relative max-w-max-width-content mx-auto px-gutter-mobile lg:px-gutter-desktop flex flex-col gap-space-xl">
     <div class="reveal-up flex flex-col items-center text-center gap-space-2xs">
       <span class="font-label-md text-label-md text-[#2563EB] uppercase font-bold tracking-wider">Vos intervenants</span>
-      <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-white font-bold tracking-tight">Des personnes formées pour vous écouter</h2>
+      <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-white font-bold tracking-tight">Nos experts sont à votre écoute.</h2>
     </div>
-    <div class="grid grid-cols-1 sm:grid-cols-3 gap-space-lg">
+    <div class="flex gap-space-lg overflow-x-auto snap-x snap-mandatory pb-space-sm sm:grid sm:grid-cols-3 sm:overflow-visible">
       <?php foreach ($intervenants as $i => $it): ?>
-      <div class="reveal-scale group relative bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-space-lg pt-space-xl flex flex-col items-center text-center gap-space-xs hover:bg-white/10 hover:-translate-y-2 transition-all duration-300" style="transition-delay:<?php echo $i * 100; ?>ms">
+      <div class="reveal-scale group relative shrink-0 w-[260px] snap-center sm:w-auto bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-space-lg pt-space-xl flex flex-col items-center text-center gap-space-xs hover:bg-white/10 hover:-translate-y-2 transition-all duration-300" style="transition-delay:<?php echo $i * 100; ?>ms">
         <?php if ($it['photo']): ?>
-        <div class="relative w-28 h-28 rounded-full p-1 bg-gradient-to-br from-[#60A5FA] to-[#2563EB] group-hover:scale-105 transition-transform duration-300">
+        <div class="relative w-36 h-36 rounded-full p-1 bg-gradient-to-br from-[#60A5FA] to-[#2563EB] group-hover:scale-105 transition-transform duration-300">
           <img src="<?php echo htmlspecialchars($it['photo']); ?>" alt="Photo d'illustration — <?php echo htmlspecialchars($it['role']); ?>" class="w-full h-full rounded-full object-cover ring-4 ring-[#13203F]">
         </div>
         <?php else: ?>
-        <div class="w-28 h-28 rounded-full p-1 bg-gradient-to-br from-[#60A5FA] to-[#2563EB] group-hover:scale-105 transition-transform duration-300">
-          <span class="w-full h-full rounded-full bg-[#1E3650] ring-4 ring-[#13203F] text-white flex items-center justify-center"><span class="material-symbols-outlined text-[44px]">diversity_3</span></span>
+        <div class="w-36 h-36 rounded-full p-1 bg-gradient-to-br from-[#60A5FA] to-[#2563EB] group-hover:scale-105 transition-transform duration-300">
+          <span class="w-full h-full rounded-full bg-[#1E3650] ring-4 ring-[#13203F] text-white flex items-center justify-center"><span class="material-symbols-outlined text-[56px]">diversity_3</span></span>
         </div>
         <?php endif; ?>
         <p class="font-headline-sm text-headline-sm text-white font-bold pt-space-xs"><?php echo htmlspecialchars($it['nom']); ?></p>
@@ -379,7 +335,7 @@ main{overflow-x:hidden;}
           <img src="<?php echo htmlspecialchars($t['photo']); ?>" alt="<?php echo htmlspecialchars($t['nom']); ?>" class="w-full h-full rounded-full object-cover ring-4 ring-white">
         </div>
         <span class="text-[#FACC15] text-[16px] tracking-wide">★★★★★</span>
-        <p class="font-body-sm text-body-sm text-[#0B1C30] leading-relaxed">« <?php echo htmlspecialchars($t['texte']); ?> »</p>
+        <p class="font-body-sm text-body-sm text-[#0B1C30] leading-relaxed text-justify">« <?php echo htmlspecialchars($t['texte']); ?> »</p>
         <div class="pt-space-xs border-t border-[#0B1C30]/8 w-full">
           <p class="font-label-lg text-label-lg text-[#0B1C30] font-bold leading-tight pt-space-sm"><?php echo htmlspecialchars($t['nom']); ?></p>
           <p class="font-body-sm text-[11px] text-[#444653]"><?php echo htmlspecialchars($t['role']); ?></p>
@@ -400,7 +356,7 @@ main{overflow-x:hidden;}
         <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:text-display-lg font-bold tracking-tight text-white mt-space-2xs">
           Parler de ce que vous vivez, c'est déjà reprendre la main.
         </h2>
-        <p class="font-body-lg text-body-lg text-white/75 mt-space-sm max-w-xl leading-relaxed">
+        <p class="font-body-lg text-body-lg text-white/75 mt-space-sm max-w-xl leading-relaxed text-justify">
           Un premier échange confidentiel pour faire le point, à votre rythme. [Engagement NexRaiz à définir, par exemple : un premier retour sous 48 h ouvrées]
         </p>
         <div class="mt-space-lg flex flex-wrap gap-space-sm">
@@ -460,6 +416,18 @@ function selectHeroAudience(type) {
     btnSalarie.className = "px-space-md py-2.5 rounded-lg font-label-lg text-label-lg text-white/80 hover:text-white transition-all duration-200";
   }
 }
+</script>
+
+<dialog id="modal">
+  <button class="close" onclick="modal.close()" aria-label="Fermer">×</button>
+  <div id="modalBody"></div>
+</dialog>
+<script src="marquete/pack-journey.js"></script>
+<script>
+document.getElementById('pack-mini-resources').innerHTML =
+  resourceCard('QUESTIONNAIRE', '3 minutes', packContent[0].quizTitle, 'Trois questions pour organiser votre réflexion et choisir une première ressource.', 'packQuiz(0)', 'Commencer') +
+  resourceCard('PODCAST · 2 VOIX', 'Environ 2 minutes', packPodcasts[0].title, 'Une capsule audio, voix féminine ou masculine, avec transcription.', 'packAudio(0)', 'Écouter') +
+  resourceCard('FILM ANIMÉ AVEC SON', 'Lecture continue', filmCatalog[0].title, 'Une histoire fictive pour illustrer un premier pas.', 'playFilm(0)', 'Regarder le film');
 </script>
 
 <?php render_footer(); ?>
