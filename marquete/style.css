@@ -91,7 +91,16 @@ button:focus-visible,a:focus-visible,summary:focus-visible {
     max-width: 1480px;
     margin: auto;
     padding: 58px 6% 65px;
-    gap: 5%
+    gap: 5%;
+    align-items: center
+}
+
+@media(min-width: 1600px) {
+    .hero {
+        max-width: min(94vw, 2200px);
+        padding: 70px 3% 80px;
+        gap: 4%
+    }
 }
 
 .eyebrow {
@@ -147,7 +156,8 @@ h3 {
     color: #59646c;
     font-size: 17px;
     line-height: 1.8;
-    margin-bottom: 28px
+    margin-bottom: 28px;
+    text-align: justify
 }
 
 .quiet {
