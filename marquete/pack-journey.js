@@ -19,7 +19,8 @@ const fusionOffers = [
 ];
 
 function resourceCard(kind, time, title, desc, action, label) {
-    return `<article class="wb-card pack-resource"><div class="wb-thumbnail"><small>${kind}</small><span aria-hidden="true">${kind.includes('FILM') ? '▶' : kind.includes('PODCAST') ? '♫' : kind.includes('CARNET') ? '✎' : '◒'}</span></div><div class="wb-card-copy"><span class="wb-duration">${time} · Accès libre</span><h3>${title}</h3><p>${desc}</p><button onclick="${action}">${label}</button></div></article>`;
+    const icon = kind.includes('FILM') ? '▶' : kind.includes('PODCAST') ? '♫' : kind.includes('CARNET') || kind.includes('EXEMPLE') || kind.includes('GUIDE') ? '✎' : kind.includes('CHECKLIST') ? '✓' : '◒';
+    return `<article class="wb-card pack-resource" data-kind="${kind}"><div class="wb-thumbnail"><small>${kind}</small><span aria-hidden="true">${icon}</span></div><div class="wb-card-copy"><span class="wb-duration">${time} · Accès libre</span><h3>${title}</h3><p>${desc}</p><button onclick="${action}">${label}</button></div></article>`;
 }
 
 function nxModal() {
