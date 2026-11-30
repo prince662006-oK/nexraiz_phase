@@ -98,6 +98,10 @@ render_stepper('assistance', 3);
           <?php endforeach; ?>
         </div>
         <p class="font-body-sm text-[12px] text-secondary">Sélectionnez la situation qui correspond le mieux à votre demande.</p>
+        <div id="autreSituationWrap" class="hidden flex-col gap-space-2xs">
+          <label for="autreSituationInput" class="font-label-md text-label-md text-on-surface font-semibold">Précisez votre situation</label>
+          <input type="text" id="autreSituationInput" maxlength="200" placeholder="Décrivez brièvement votre situation..." class="h-11 px-space-sm rounded-xl border border-outline-variant bg-surface-container-lowest font-body-sm text-body-sm focus:outline-none focus:border-primary">
+        </div>
       </div>
 
       <div class="flex flex-col gap-space-sm">
@@ -217,13 +221,29 @@ render_stepper('assistance', 3);
   var prioritesInput = document.getElementById('prioritesInput');
 
   var situationGroup = document.getElementById('situationGroup');
+  var autreSituationWrap = document.getElementById('autreSituationWrap');
+  var autreSituationInput = document.getElementById('autreSituationInput');
   if (situationGroup) {
     situationGroup.querySelectorAll('.situation-card').forEach(function(card) {
       card.addEventListener('click', function() {
         situationGroup.querySelectorAll('.situation-card').forEach(function(c) { c.classList.remove('border-primary-container', 'bg-primary-container/5'); });
         card.classList.add('border-primary-container', 'bg-primary-container/5');
         situationInput.value = card.getAttribute('data-label');
+        var estAutre = card.getAttribute('data-label') === 'Autre situation';
+        autreSituationWrap.classList.toggle('hidden', !estAutre);
+        autreSituationWrap.classList.toggle('flex', estAutre);
+        autreSituationInput.required = estAutre;
+        if (!estAutre) autreSituationInput.value = '';
       });
+    });
+  }
+
+  var qualifForm = document.getElementById('qualifForm');
+  if (qualifForm) {
+    qualifForm.addEventListener('submit', function() {
+      if (situationInput.value === 'Autre situation' && autreSituationInput.value.trim()) {
+        situationInput.value = 'Autre situation : ' + autreSituationInput.value.trim();
+      }
     });
   }
 

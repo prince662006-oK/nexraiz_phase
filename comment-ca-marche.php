@@ -15,6 +15,7 @@ $faq = [
     ['q' => 'Puis-je changer de pack en cours de route ?', 'r' => "Oui, si votre situation évolue, votre consultant peut vous orienter vers un pack plus adapté. Contactez notre équipe pour en discuter."],
     ['q' => "Que se passe-t-il si je dois annuler ou reporter mon rendez-vous ?", 'r' => "Vous pouvez reporter ou annuler gratuitement jusqu'à 24h avant votre rendez-vous depuis votre espace client. Passé ce délai, des conditions spécifiques à chaque pack peuvent s'appliquer."],
     ['q' => 'NexRaiz remplace-t-il un avocat ou un professionnel de santé ?', 'r' => "Non. NexRaiz propose de l'information, de l'orientation et du coaching. En cas de besoin spécifique (juridique, médical, psychologique), nous vous orientons vers un professionnel qualifié."],
+    ['q' => 'Puis-je être remboursé·e après avoir payé ?', 'r' => "Non, aucun remboursement n'est effectué après paiement. Nous vous invitons à bien vérifier votre choix de pack et les modalités avant de valider votre paiement."],
 ];
 
 render_head('Comment ça marche — NexRaiz', 'Découvrez les 5 étapes du parcours NexRaiz, de la création de votre compte au suivi de votre dossier.');
