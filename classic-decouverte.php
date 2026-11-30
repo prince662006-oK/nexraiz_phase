@@ -9,10 +9,10 @@ $raisons = [
 ];
 
 $apporte = [
-    ['numero' => '01', 'titre' => 'Valoriser votre parcours', 'texte' => 'Un bilan complet pour révéler vos compétences clés, vos réussites chiffrées et ce qui vous rend unique sur le marché.'],
-    ['numero' => '02', 'titre' => 'Renforcer votre CV', 'texte' => "Structure, mots-clés, résultats mesurables : un CV limpide et moderne qui donne envie aux recruteurs de vous rencontrer."],
-    ['numero' => '03', 'titre' => 'Lettre & profil en ligne', 'texte' => 'Une lettre de motivation ciblée et un profil LinkedIn cohérent avec votre nouveau positionnement professionnel.'],
-    ['numero' => '04', 'titre' => 'Préparer vos entretiens', 'texte' => "Simulations réelles avec votre coach, réponses aux questions pièges et argumentaire d'entretien sur-mesure.", 'mis_en_avant' => true],
+    ['numero' => '01', 'icone' => 'emoji_objects', 'titre' => 'Valoriser votre parcours', 'texte' => 'Un bilan complet pour révéler vos compétences clés, vos réussites chiffrées et ce qui vous rend unique sur le marché.'],
+    ['numero' => '02', 'icone' => 'description', 'titre' => 'Renforcer votre CV', 'texte' => "Structure, mots-clés, résultats mesurables : un CV limpide et moderne qui donne envie aux recruteurs de vous rencontrer."],
+    ['numero' => '03', 'icone' => 'badge', 'titre' => 'Lettre & profil en ligne', 'texte' => 'Une lettre de motivation ciblée et un profil LinkedIn cohérent avec votre nouveau positionnement professionnel.'],
+    ['numero' => '04', 'icone' => 'forum', 'titre' => 'Préparer vos entretiens', 'texte' => "Simulations réelles avec votre coach, réponses aux questions pièges et argumentaire d'entretien sur-mesure.", 'mis_en_avant' => true],
 ];
 
 $etapesAccompagnement = [
@@ -47,6 +47,7 @@ $faq = [
 render_head('Pack Classic — Optimisez votre candidature', "Le Pack Classic NexRaiz vous aide à retravailler votre CV, votre lettre de motivation et votre préparation aux entretiens, avec un coach dédié.");
 render_top_header('packs');
 ?>
+<style>@import url('marquete/style.css');</style>
 <style>
 main{overflow-x:hidden;}
 .reveal-up,.reveal-scale,.reveal-left,.reveal-right{opacity:0;transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1);will-change:opacity,transform;}
@@ -80,11 +81,10 @@ main{overflow-x:hidden;}
           Pack Classic · Candidature &amp; entretien
         </span>
         <h1 class="font-headline-xl-mobile text-headline-xl-mobile md:font-display-lg md:text-display-lg text-on-surface font-bold tracking-tight">
-          Votre parcours a de la valeur.<br>
-          <span class="text-primary">Faisons-la voir aux recruteurs.</span>
+          Votre talent mérite <span class="text-primary">d'être remarqué.</span>
         </h1>
-        <p class="font-body-md text-body-md md:font-body-lg md:text-body-lg text-secondary max-w-max-width-reading">
-          Un accompagnement concret pour mettre en lumière vos réussites, renforcer votre CV, votre lettre de motivation et votre profil en ligne, et avancer en entretien sûr·e de vous.
+        <p class="font-body-md text-body-md md:font-body-lg md:text-body-lg text-secondary max-w-max-width-reading text-justify">
+          Votre parcours a de la valeur. Donnez à votre CV, à votre profil LinkedIn et à vos entretiens les moyens de la révéler.
         </p>
         <div class="flex flex-col sm:flex-row gap-space-sm pt-space-2xs">
           <a href="#quiz" class="h-12 px-space-lg rounded-xl bg-[#0B192C] text-white font-label-lg text-label-lg flex items-center justify-center gap-space-2xs shadow-sm hover:opacity-90 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200">
@@ -135,7 +135,7 @@ main{overflow-x:hidden;}
 <?php render_stepper('classic', 1); ?>
 
 <!-- Vous vous reconnaissez ? -->
-<section id="contenu" class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-xl">
+<section id="contenu" class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-xl bg-[#F3F6FF]">
   <div class="max-w-max-width-content mx-auto flex flex-col gap-space-md">
     <div class="reveal-up flex flex-col gap-space-2xs">
       <span class="font-label-badge text-label-badge uppercase tracking-wider text-tertiary font-bold">Vous vous reconnaissez ?</span>
@@ -160,21 +160,21 @@ main{overflow-x:hidden;}
 <!-- Notre approche -->
 <section class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-xl bg-surface-container-low">
   <div class="max-w-max-width-content mx-auto grid grid-cols-1 lg:grid-cols-2 gap-space-2xl items-center">
-    <div class="reveal-left relative mx-auto max-w-md lg:max-w-none h-[26rem] sm:h-[32rem] lg:h-[36rem] flex items-end justify-center">
+    <div class="reveal-left relative mx-auto max-w-lg lg:max-w-none h-[30rem] sm:h-[36rem] lg:h-[42rem] flex items-end justify-center">
       <div class="absolute inset-0 flex items-center justify-center">
-        <div class="w-64 h-64 sm:w-80 sm:h-80 rounded-full bg-gradient-to-br from-primary-container/25 via-tertiary-fixed/30 to-transparent blur-3xl"></div>
+        <div class="w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-gradient-to-br from-primary-container/25 via-tertiary-fixed/30 to-transparent blur-3xl"></div>
       </div>
       <img src="img_classic/full-body-cutout-transparent.png" alt="Candidate accompagnée par NexRaiz, heureuse d'avoir obtenu son offre d'embauche" class="relative z-10 h-full max-w-full w-auto object-contain drop-shadow-2xl classic-float">
-      <div class="absolute bottom-6 -right-2 sm:-right-8 z-20 w-64 bg-[#0B192C] text-white rounded-xl shadow-lg p-space-sm flex flex-col gap-space-2xs">
+      <div class="absolute bottom-6 -right-2 sm:-right-8 z-20 w-72 bg-[#0B192C] text-white rounded-xl shadow-lg p-space-md flex flex-col gap-space-xs">
         <span class="font-label-badge text-label-badge uppercase tracking-wide text-[#F0A83E] font-bold">Témoignage</span>
-        <p class="font-body-sm text-body-sm text-white leading-snug">« Grâce à l'accompagnement, j'ai enfin un CV qui me ressemble. »</p>
-        <p class="font-label-md text-[10px] text-white/60">Amina K. — Cliente accompagnée</p>
+        <p class="font-body-md text-body-md text-white leading-snug">« Grâce à l'accompagnement, j'ai enfin un CV qui me ressemble. »</p>
+        <p class="font-label-md text-[12px] text-white/70">Amina K. — Cliente accompagnée</p>
       </div>
     </div>
     <div class="reveal-right flex flex-col gap-space-sm">
       <span class="font-label-badge text-label-badge uppercase tracking-wider text-primary font-bold">Notre approche</span>
       <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-surface font-bold">On part de votre histoire, pas d'un modèle tout fait</h2>
-      <p class="font-body-md text-body-md text-secondary leading-relaxed">
+      <p class="font-body-lg text-body-lg text-on-surface leading-relaxed text-justify">
         Chaque parcours est unique. Votre coach vous écoute, repère vos points forts et vous aide à les présenter avec vos propres mots, pour une candidature authentique et convaincante auprès des recruteurs.
       </p>
       <ul class="flex flex-col gap-space-sm pt-space-2xs">
@@ -191,9 +191,9 @@ main{overflow-x:hidden;}
           <span class="font-body-sm text-body-sm text-on-surface"><span class="font-bold">Un suivi humain, pas seulement un modèle :</span> votre coach reste disponible tout au long de votre accompagnement.</span>
         </li>
       </ul>
-      <a href="#quiz" class="self-start h-11 px-space-lg rounded-xl bg-primary-container text-white font-label-lg text-label-lg flex items-center justify-center gap-space-2xs shadow-sm hover:bg-primary hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 mt-space-2xs">
+      <a href="#quiz" class="self-start h-14 px-space-xl rounded-xl bg-primary-container text-white font-label-lg text-label-lg font-bold flex items-center justify-center gap-space-2xs shadow-lg hover:bg-primary hover:scale-[1.03] active:scale-[0.98] transition-all duration-200 mt-space-sm">
         <span>Commencer maintenant</span>
-        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
       </a>
     </div>
   </div>
@@ -258,51 +258,14 @@ main{overflow-x:hidden;}
   </div>
 </section>
 
-<!-- Conseils courts -->
+<!-- Ressources gratuites : mini-test, podcast, film -->
 <section class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-xl bg-surface-container-low">
   <div class="max-w-max-width-content mx-auto flex flex-col gap-space-md">
     <div class="reveal-up flex flex-col gap-space-2xs">
-      <span class="font-label-badge text-label-badge uppercase tracking-wider text-primary font-bold">À écouter · À regarder</span>
-      <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-surface font-bold">Des conseils courts, à votre rythme</h2>
+      <span class="font-label-badge text-label-badge uppercase tracking-wider text-primary font-bold">Pour commencer librement</span>
+      <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-surface font-bold">Un mini-test, un podcast, un film</h2>
     </div>
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
-
-      <div class="reveal-up bg-surface-container-lowest rounded-xl shadow-sm p-space-md flex flex-col gap-space-sm hover:shadow-md transition-shadow duration-300">
-        <div class="flex items-center justify-between">
-          <span class="flex items-center gap-space-2xs font-label-lg text-label-lg text-on-surface font-bold"><span class="material-symbols-outlined text-[18px] text-primary">headphones</span>Capsules audio</span>
-          <span class="font-label-md text-[10px] px-space-xs py-0.5 rounded-full bg-blue-100 text-blue-700 font-bold uppercase tracking-wide">Bientôt disponible</span>
-        </div>
-        <div class="rounded-xl bg-[#0B192C] p-space-sm flex items-center gap-space-sm">
-          <button type="button" disabled class="w-11 h-11 rounded-full bg-[#F0A83E] text-[#0B192C] flex items-center justify-center shrink-0 opacity-70 cursor-not-allowed" aria-label="Lecture bientôt disponible">
-            <span class="material-symbols-outlined text-[22px]">play_arrow</span>
-          </button>
-          <div class="flex-1 min-w-0">
-            <p class="font-label-lg text-label-lg text-white font-bold truncate">Comment reformuler votre expérience</p>
-            <div class="flex items-end gap-0.5 h-4 mt-1" aria-hidden="true">
-              <?php foreach ([40,70,55,90,35,60,45,80,50,65,30,70,55,45,60] as $h): ?>
-              <span class="w-1 bg-white/25 rounded-full" style="height:<?php echo $h; ?>%"></span>
-              <?php endforeach; ?>
-            </div>
-          </div>
-        </div>
-        <p class="font-body-sm text-[11px] text-secondary">Les extraits audio arrivent très prochainement — revenez bientôt les écouter ici.</p>
-      </div>
-
-      <div class="reveal-up bg-surface-container-lowest rounded-xl shadow-sm p-space-md flex flex-col gap-space-sm hover:shadow-md transition-shadow duration-300" style="transition-delay:120ms">
-        <div class="flex items-center justify-between">
-          <span class="flex items-center gap-space-2xs font-label-lg text-label-lg text-on-surface font-bold"><span class="material-symbols-outlined text-[18px] text-primary">smart_display</span>Film &amp; Masterclass</span>
-          <span class="font-label-md text-[10px] px-space-xs py-0.5 rounded-full bg-blue-100 text-blue-700 font-bold uppercase tracking-wide">Bientôt disponible</span>
-        </div>
-        <button type="button" id="videoPlaceholderBtn" class="relative rounded-xl overflow-hidden h-36 group">
-          <img src="img_classic/professional_headshot_portrait_of_a_smiling_successful_young_african_woman.png" alt="Masterclass : réussir son entretien" class="w-full h-full object-cover">
-          <span class="absolute inset-0 bg-[#0B192C]/40"></span>
-          <span class="absolute inset-0 flex items-center justify-center">
-            <span class="w-12 h-12 rounded-full bg-white/90 flex items-center justify-center text-primary group-hover:scale-105 transition-transform"><span class="material-symbols-outlined text-[26px]">play_arrow</span></span>
-          </span>
-        </button>
-        <p class="font-body-sm text-[11px] text-secondary">« Réussir son entretien » — la vidéo sera ajoutée ici dès qu'elle sera prête.</p>
-      </div>
-    </div>
+    <div class="wb-grid" id="pack-mini-resources"></div>
   </div>
 </section>
 
@@ -311,32 +274,32 @@ main{overflow-x:hidden;}
   <div class="max-w-max-width-content mx-auto flex flex-col gap-space-lg items-center text-center">
     <div class="reveal-up flex flex-col gap-space-2xs items-center">
       <span class="font-label-badge text-label-badge uppercase tracking-wider text-primary font-bold">Ce que le Pack Classic vous apporte</span>
-      <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-surface font-bold max-w-2xl">Une candidature qui vous ressemble, et qui convainc</h2>
+      <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-surface font-bold max-w-2xl underline decoration-tertiary decoration-4 underline-offset-8">Une candidature qui vous ressemble, et qui convainc</h2>
     </div>
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-sm w-full">
       <?php foreach ($apporte as $i => $a): ?>
-      <div class="reveal-up rounded-xl p-space-md text-left flex flex-col gap-space-2xs transition-all duration-300 hover:-translate-y-1 hover:shadow-lg <?php echo !empty($a['mis_en_avant']) ? 'bg-[#0B192C] text-white' : 'bg-surface-container-low text-on-surface'; ?>" style="transition-delay:<?php echo $i * 90; ?>ms">
-        <span class="font-headline-md text-headline-md font-bold <?php echo !empty($a['mis_en_avant']) ? 'text-[#F0A83E]' : 'text-primary/60'; ?>"><?php echo $a['numero']; ?></span>
-        <h3 class="font-label-lg text-label-lg font-bold"><?php echo htmlspecialchars($a['titre']); ?></h3>
-        <p class="font-body-sm text-[11px] leading-relaxed <?php echo !empty($a['mis_en_avant']) ? 'text-white/70' : 'text-secondary'; ?>"><?php echo htmlspecialchars($a['texte']); ?></p>
+      <div class="reveal-up rounded-xl p-space-md text-left flex flex-col gap-space-xs transition-all duration-300 hover:-translate-y-1 hover:shadow-lg bg-surface-container-low text-on-surface" style="transition-delay:<?php echo $i * 90; ?>ms">
+        <span class="w-11 h-11 rounded-xl bg-primary-container/10 text-primary flex items-center justify-center"><span class="material-symbols-outlined text-[22px]"><?php echo $a['icone']; ?></span></span>
+        <h3 class="font-label-lg text-label-lg font-bold mt-space-2xs"><?php echo htmlspecialchars($a['titre']); ?></h3>
+        <p class="font-body-sm text-[11px] leading-relaxed text-secondary"><?php echo htmlspecialchars($a['texte']); ?></p>
       </div>
       <?php endforeach; ?>
     </div>
 
-    <div class="reveal-up w-full bg-surface-container-low rounded-2xl p-space-lg flex flex-col gap-space-lg">
+    <div class="reveal-up w-full bg-[#0B192C] rounded-2xl p-space-lg flex flex-col gap-space-lg">
       <div class="flex flex-col gap-space-2xs items-center text-center">
-        <h3 class="font-headline-md text-headline-md text-on-surface font-bold">Comment se déroule l'accompagnement ?</h3>
-        <p class="font-body-sm text-body-sm text-secondary">4 étapes structurées pour des livrables visibles et durables.</p>
+        <h3 class="font-headline-md text-headline-md text-white font-bold">Comment se déroule l'accompagnement ?</h3>
+        <p class="font-body-sm text-body-sm text-white/60">4 étapes pour avancer avec méthode et confiance.</p>
       </div>
       <div class="grid grid-cols-2 md:grid-cols-4 gap-space-md">
         <?php foreach ($etapesAccompagnement as $i => $e): ?>
-        <div class="reveal-up flex flex-col gap-space-xs text-left relative" style="transition-delay:<?php echo $i * 90; ?>ms">
+        <div class="reveal-up flex flex-col items-center gap-space-xs text-center relative" style="transition-delay:<?php echo $i * 90; ?>ms">
           <?php if ($i < count($etapesAccompagnement) - 1): ?>
-          <div class="hidden md:block absolute top-4 left-[2.25rem] w-[calc(100%-1.75rem)] h-0 border-t-2 border-dashed border-outline-variant"></div>
+          <span class="hidden md:flex absolute top-4 left-1/2 w-full items-center justify-center text-[#F0A83E]/50 material-symbols-outlined text-[18px]">arrow_forward</span>
           <?php endif; ?>
-          <span class="relative z-10 w-8 h-8 rounded-full flex items-center justify-center font-label-md text-label-md font-bold text-white <?php echo $e['couleur'] === 'tertiary' ? 'bg-tertiary' : 'bg-primary-container'; ?>"><?php echo $e['numero']; ?></span>
-          <h4 class="font-label-lg text-label-lg text-on-surface font-bold"><?php echo htmlspecialchars($e['titre']); ?></h4>
-          <p class="font-body-sm text-[11px] text-secondary leading-relaxed"><?php echo htmlspecialchars($e['texte']); ?></p>
+          <span class="relative z-10 w-9 h-9 rounded-full flex items-center justify-center font-label-md text-label-md font-bold text-[#0B192C] bg-[#F0A83E]"><?php echo $e['numero']; ?></span>
+          <h4 class="font-label-lg text-label-lg text-white font-bold"><?php echo htmlspecialchars($e['titre']); ?></h4>
+          <p class="font-body-sm text-[11px] text-white/60 leading-relaxed"><?php echo htmlspecialchars($e['texte']); ?></p>
         </div>
         <?php endforeach; ?>
       </div>
@@ -352,13 +315,13 @@ main{overflow-x:hidden;}
       <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-surface font-bold">Des expert·es du recrutement à vos côtés</h2>
       <p class="font-body-sm text-body-sm text-secondary max-w-max-width-reading">Une équipe de coachs et de professionnel·les RH qui connaissent les attentes réelles des recruteurs.</p>
     </div>
-    <div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+    <div class="flex gap-space-sm overflow-x-auto snap-x snap-mandatory pb-space-sm sm:grid sm:grid-cols-3 sm:overflow-visible">
       <?php foreach ($equipe as $i => $m): ?>
-      <div class="reveal-up bg-surface-container-lowest rounded-xl shadow-sm p-space-md flex items-center gap-space-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300" style="transition-delay:<?php echo $i * 100; ?>ms">
+      <div class="reveal-up shrink-0 w-[260px] snap-center sm:w-auto bg-surface-container-lowest rounded-xl shadow-sm p-space-md flex items-center gap-space-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300" style="transition-delay:<?php echo $i * 100; ?>ms">
         <?php if (!empty($m['photo'])): ?>
-        <img src="<?php echo htmlspecialchars($m['photo']); ?>" alt="<?php echo htmlspecialchars($m['nom']); ?>" class="w-14 h-14 rounded-xl object-cover shrink-0">
+        <img src="<?php echo htmlspecialchars($m['photo']); ?>" alt="<?php echo htmlspecialchars($m['nom']); ?>" class="w-20 h-20 rounded-xl object-cover shrink-0">
         <?php else: ?>
-        <div class="w-14 h-14 rounded-xl <?php echo $m['couleur']; ?> text-white flex items-center justify-center font-label-lg text-label-lg font-bold shrink-0"><?php echo htmlspecialchars($m['initiales']); ?></div>
+        <div class="w-20 h-20 rounded-xl <?php echo $m['couleur']; ?> text-white flex items-center justify-center font-headline-sm text-headline-sm font-bold shrink-0"><?php echo htmlspecialchars($m['initiales']); ?></div>
         <?php endif; ?>
         <div class="flex flex-col gap-space-2xs min-w-0">
           <p class="font-label-lg text-label-lg text-on-surface font-bold truncate"><?php echo htmlspecialchars($m['nom']); ?></p>
@@ -377,9 +340,9 @@ main{overflow-x:hidden;}
 
 <!-- Avis clients -->
 <section class="w-full bg-[#0B192C] px-gutter-mobile lg:px-gutter-desktop py-space-2xl">
-  <div class="max-w-max-width-content mx-auto grid grid-cols-1 lg:grid-cols-[0.75fr_1.6fr] gap-space-xl items-start">
+  <div class="max-w-max-width-content mx-auto flex flex-col gap-space-xl">
 
-    <div class="reveal-up flex flex-col gap-space-sm lg:sticky lg:top-24">
+    <div class="reveal-up flex flex-col gap-space-sm text-center items-center max-w-2xl mx-auto">
       <span class="font-label-badge text-label-badge uppercase tracking-wider text-[#F0A83E] font-bold">Ils en parlent</span>
       <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-white font-bold">Témoignages de nos candidat·es <span class="italic text-[#8FB2FF]">satisfait·es</span></h2>
       <p class="font-body-md text-body-md text-white/60">Nos candidat·es sont au cœur de tout ce que nous faisons. Leur réussite est notre priorité.</p>
@@ -403,55 +366,25 @@ main{overflow-x:hidden;}
   </div>
 </section>
 
-<!-- Tarif + FAQ -->
+<!-- FAQ -->
 <section class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-xl bg-surface-container-low">
-  <div class="max-w-max-width-content mx-auto grid grid-cols-1 lg:grid-cols-[1fr_1.2fr] gap-space-lg items-start">
-
-    <div class="reveal-left bg-[#0B192C] text-white rounded-2xl p-space-lg flex flex-col gap-space-sm hover:shadow-2xl transition-shadow duration-300">
-      <h3 class="font-headline-lg text-headline-lg font-bold">Pack Classic</h3>
-      <p class="font-body-sm text-body-sm text-white/70">Un accompagnement complet pour optimiser votre candidature et préparer vos entretiens.</p>
-      <ul class="flex flex-col gap-space-xs pt-space-xs">
-        <li class="flex items-start gap-space-xs font-body-sm text-body-sm"><span class="material-symbols-outlined text-[16px] text-[#F0A83E] mt-0.5">check</span>Bilan de parcours approfondi avec un coach</li>
-        <li class="flex items-start gap-space-xs font-body-sm text-body-sm"><span class="material-symbols-outlined text-[16px] text-[#F0A83E] mt-0.5">check</span>CV et lettre de motivation entièrement retravaillés</li>
-        <li class="flex items-start gap-space-xs font-body-sm text-body-sm"><span class="material-symbols-outlined text-[16px] text-[#F0A83E] mt-0.5">check</span>Profil LinkedIn optimisé</li>
-        <li class="flex items-start gap-space-xs font-body-sm text-body-sm"><span class="material-symbols-outlined text-[16px] text-[#F0A83E] mt-0.5">check</span>Simulation d'entretien personnalisée</li>
-        <li class="flex items-start gap-space-xs font-body-sm text-body-sm"><span class="material-symbols-outlined text-[16px] text-[#F0A83E] mt-0.5">check</span>Accès à votre tableau de bord candidat</li>
-      </ul>
-      <a href="<?php echo htmlspecialchars(step_url(2, 'classic')); ?>" class="h-12 px-space-lg rounded-xl bg-[#F0A83E] text-[#0B192C] font-label-lg text-label-lg flex items-center justify-center gap-space-2xs shadow-sm hover:opacity-90 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 mt-space-xs">
-        <span>Réserver mon accompagnement</span>
-        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-      </a>
-      <p class="font-body-sm text-[10px] text-white/50 flex items-center gap-space-2xs"><span class="material-symbols-outlined text-[14px]">lock</span>Paiement sécurisé · Sans engagement</p>
-    </div>
-
-    <div class="reveal-right flex flex-col gap-space-sm">
-      <h3 class="font-headline-md text-headline-md text-on-surface font-bold">Questions fréquentes</h3>
-      <div class="flex flex-col gap-space-sm" id="faqAccordion">
-        <?php foreach ($faq as $i => $item): ?>
-        <div class="reveal-up accordion-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-300" style="transition-delay:<?php echo $i * 80; ?>ms">
-          <button type="button" class="accordion-trigger w-full flex items-center gap-space-sm p-space-md text-left">
-            <span class="flex-1 font-label-lg text-label-lg text-on-surface font-bold"><?php echo htmlspecialchars($item['q']); ?></span>
-            <span class="material-symbols-outlined text-[20px] text-secondary accordion-chevron transition-transform">expand_more</span>
-          </button>
-          <div class="accordion-panel px-space-md pb-space-md" style="display:none">
-            <p class="font-body-sm text-body-sm text-secondary leading-relaxed"><?php echo htmlspecialchars($item['r']); ?></p>
-          </div>
+  <div class="max-w-3xl mx-auto flex flex-col gap-space-sm">
+    <h3 class="font-headline-md text-headline-md text-on-surface font-bold text-center">Questions fréquentes</h3>
+    <div class="flex flex-col gap-space-sm" id="faqAccordion">
+      <?php foreach ($faq as $i => $item): ?>
+      <div class="reveal-up accordion-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-300" style="transition-delay:<?php echo $i * 80; ?>ms">
+        <button type="button" class="accordion-trigger w-full flex items-center gap-space-sm p-space-md text-left">
+          <span class="flex-1 font-label-lg text-label-lg text-on-surface font-bold"><?php echo htmlspecialchars($item['q']); ?></span>
+          <span class="material-symbols-outlined text-[20px] text-secondary accordion-chevron transition-transform">expand_more</span>
+        </button>
+        <div class="accordion-panel px-space-md pb-space-md" style="display:none">
+          <p class="font-body-sm text-body-sm text-secondary leading-relaxed"><?php echo htmlspecialchars($item['r']); ?></p>
         </div>
-        <?php endforeach; ?>
       </div>
+      <?php endforeach; ?>
     </div>
-  </div>
-</section>
-
-<!-- CTA final -->
-<section class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-xl">
-  <div class="reveal-scale max-w-max-width-content mx-auto rounded-2xl bg-gradient-to-br from-[#2563EB] to-[#1E3E62] text-white p-space-lg md:p-space-xl flex flex-col md:flex-row md:items-center gap-space-md md:justify-between">
-    <div class="flex flex-col gap-space-2xs">
-      <h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-lg md:text-headline-lg font-bold max-w-lg">Votre prochaine opportunité commence par une candidature qui vous ressemble.</h2>
-      <p class="font-body-sm text-body-sm text-white/80">Un premier échange pour faire le point, sans engagement.</p>
-    </div>
-    <a href="<?php echo htmlspecialchars(step_url(2, 'classic')); ?>" class="shrink-0 h-12 px-space-lg rounded-xl bg-white text-primary font-label-lg text-label-lg flex items-center justify-center gap-space-2xs shadow-sm hover:opacity-90 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200">
-      <span>Je me lance</span>
+    <a href="<?php echo htmlspecialchars(step_url(2, 'classic')); ?>" class="self-center mt-space-sm h-12 px-space-lg rounded-xl bg-[#F0A83E] text-[#0B192C] font-label-lg text-label-lg flex items-center justify-center gap-space-2xs shadow-sm hover:opacity-90 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200">
+      <span>Réserver mon accompagnement</span>
       <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
     </a>
   </div>
@@ -630,6 +563,18 @@ main{overflow-x:hidden;}
 
   afficherQuestion();
 })();
+</script>
+
+<dialog id="modal">
+  <button class="close" onclick="modal.close()" aria-label="Fermer">×</button>
+  <div id="modalBody"></div>
+</dialog>
+<script src="marquete/pack-journey.js"></script>
+<script>
+document.getElementById('pack-mini-resources').innerHTML =
+  resourceCard('QUESTIONNAIRE', '3 minutes', packContent[1].quizTitle, 'Trois questions pour organiser votre réflexion et choisir une première ressource.', 'packQuiz(1)', 'Commencer') +
+  resourceCard('PODCAST · 2 VOIX', 'Environ 2 minutes', packPodcasts[2].title, 'Une capsule audio, voix féminine ou masculine, avec transcription.', 'packAudio(2)', 'Écouter') +
+  resourceCard('FILM ANIMÉ AVEC SON', 'Lecture continue', filmCatalog[1].title, 'Une histoire fictive pour illustrer un premier pas.', 'playFilm(1)', 'Regarder le film');
 </script>
 
 <?php render_footer(); ?>
