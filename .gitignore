@@ -7,3 +7,8 @@ uploads/*
 
 # Fichier parasite vide trouvé à la racine (résidu d'une commande tapée par erreur).
 /-w
+
+# Clés API réelles (Groq, Stripe, Neemii, Google OAuth) : jamais dans le dépôt,
+# qui est public. Était suivi par erreur jusqu'ici malgré le commentaire du
+# fichier affirmant le contraire — voir includes/env.local.php.
+includes/env.local.php
