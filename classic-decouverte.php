@@ -132,10 +132,11 @@ main{overflow-x:hidden;}
   </div>
 </section>
 
+<div class="bg-[#F3F6FF]">
 <?php render_stepper('classic', 1); ?>
 
 <!-- Vous vous reconnaissez ? -->
-<section id="contenu" class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-xl bg-[#F3F6FF]">
+<section id="contenu" class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-xl">
   <div class="max-w-max-width-content mx-auto flex flex-col gap-space-md">
     <div class="reveal-up flex flex-col gap-space-2xs">
       <span class="font-label-badge text-label-badge uppercase tracking-wider text-tertiary font-bold">Vous vous reconnaissez ?</span>
@@ -156,6 +157,7 @@ main{overflow-x:hidden;}
     </div>
   </div>
 </section>
+</div>
 
 <!-- Notre approche -->
 <section class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-xl bg-surface-container-low">
@@ -177,18 +179,18 @@ main{overflow-x:hidden;}
       <p class="font-body-lg text-body-lg text-on-surface leading-relaxed text-justify">
         Chaque parcours est unique. Votre coach vous écoute, repère vos points forts et vous aide à les présenter avec vos propres mots, pour une candidature authentique et convaincante auprès des recruteurs.
       </p>
-      <ul class="flex flex-col gap-space-sm pt-space-2xs">
-        <li class="flex items-start gap-space-xs">
-          <span class="material-symbols-outlined text-[18px] text-primary mt-0.5">check_circle</span>
-          <span class="font-body-sm text-body-sm text-on-surface"><span class="font-bold">Écoute et diagnostic sur-mesure :</span> un premier échange pour analyser vos candidatures et retours actuels.</span>
+      <ul class="flex flex-col gap-space-md pt-space-2xs">
+        <li class="flex items-start gap-space-sm">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-tertiary-fixed/60 text-tertiary shrink-0"><span class="material-symbols-outlined text-[20px]">search</span></span>
+          <span class="font-body-sm text-body-sm text-on-surface pt-1"><span class="font-bold block">Écoute et diagnostic sur-mesure</span>Un premier échange pour analyser vos candidatures et retours actuels.</span>
         </li>
-        <li class="flex items-start gap-space-xs">
-          <span class="material-symbols-outlined text-[18px] text-primary mt-0.5">check_circle</span>
-          <span class="font-body-sm text-body-sm text-on-surface"><span class="font-bold">Des recommandations concrètes et applicables :</span> réécriture de vos documents, optimisation LinkedIn, arguments d'entretien.</span>
+        <li class="flex items-start gap-space-sm">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-tertiary-fixed/60 text-tertiary shrink-0"><span class="material-symbols-outlined text-[20px]">edit_note</span></span>
+          <span class="font-body-sm text-body-sm text-on-surface pt-1"><span class="font-bold block">Des recommandations concrètes</span>CV, profil LinkedIn, entretiens : des conseils directement applicables.</span>
         </li>
-        <li class="flex items-start gap-space-xs">
-          <span class="material-symbols-outlined text-[18px] text-primary mt-0.5">check_circle</span>
-          <span class="font-body-sm text-body-sm text-on-surface"><span class="font-bold">Un suivi humain, pas seulement un modèle :</span> votre coach reste disponible tout au long de votre accompagnement.</span>
+        <li class="flex items-start gap-space-sm">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-tertiary-fixed/60 text-tertiary shrink-0"><span class="material-symbols-outlined text-[20px]">groups</span></span>
+          <span class="font-body-sm text-body-sm text-on-surface pt-1"><span class="font-bold block">Un suivi humain et attentif</span>Votre coach reste à vos côtés tout au long de votre accompagnement.</span>
         </li>
       </ul>
       <a href="#quiz" class="self-start h-14 px-space-xl rounded-xl bg-primary-container text-white font-label-lg text-label-lg font-bold flex items-center justify-center gap-space-2xs shadow-lg hover:bg-primary hover:scale-[1.03] active:scale-[0.98] transition-all duration-200 mt-space-sm">
