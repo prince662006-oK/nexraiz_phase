@@ -97,9 +97,9 @@ button:focus-visible,a:focus-visible,summary:focus-visible {
 
 @media(min-width: 1600px) {
     .hero {
-        max-width: min(94vw, 2200px);
-        padding: 70px 3% 80px;
-        gap: 4%
+        max-width: 96vw;
+        padding: 70px 2.5% 80px;
+        gap: 3%
     }
 }
 
