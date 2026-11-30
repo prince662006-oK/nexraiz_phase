@@ -39,6 +39,7 @@ render_top_header();
 <style>@import url('marquete/style.css');</style>
 <style>
 main{overflow-x:hidden;}
+.wb-card[hidden]{display:none;}
 .reveal-up,.reveal-scale,.reveal-left,.reveal-right{opacity:0;transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1);will-change:opacity,transform;}
 .reveal-up{transform:translateY(24px);}
 .reveal-scale{transform:scale(.94);}
@@ -162,15 +163,23 @@ main{overflow-x:hidden;}
   </div>
 </section>
 
-<!-- Ressources gratuites : mini-test, podcast, film -->
-<section class="w-full px-gutter-mobile lg:px-gutter-desktop py-space-xl">
-  <div class="max-w-max-width-content mx-auto flex flex-col gap-space-md">
-    <div class="text-center max-w-2xl mx-auto mb-space-sm">
-      <span class="font-label-md text-label-md uppercase tracking-widest text-primary font-bold">Pour commencer librement</span>
-      <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold mt-space-2xs">Un mini-test, un podcast, un film</h2>
+<!-- Ressources gratuites : grille complete avec filtres -->
+<section class="wb-hub section">
+  <div class="wb-head">
+    <div>
+      <h2>Un petit temps pour vous.<br>Une nouvelle façon d'avancer.</h2>
     </div>
-    <div class="wb-grid" id="pack-mini-resources"></div>
+    <p>Évaluez votre ressenti, écoutez un podcast, prenez un moment pour réfléchir ou regardez un film animé — à votre rythme, sans inscription.</p>
   </div>
+  <div class="wb-filters" role="group" aria-label="Filtrer les ressources">
+    <button type="button" aria-pressed="true" onclick="wbFilter('Tout', this)">Tout</button>
+    <button type="button" aria-pressed="false" onclick="wbFilter('Évaluer', this)">Évaluer</button>
+    <button type="button" aria-pressed="false" onclick="wbFilter('Écouter', this)">Écouter</button>
+    <button type="button" aria-pressed="false" onclick="wbFilter('Réfléchir', this)">Réfléchir</button>
+    <button type="button" aria-pressed="false" onclick="wbFilter('Regarder', this)">Regarder</button>
+  </div>
+  <div class="wb-grid" id="pack-mini-resources"></div>
+  <p class="wb-disclaimer">Les réponses et notes ne sont ni envoyées ni enregistrées. Les voix sont synthétiques et les personnages des films sont fictifs.</p>
 </section>
 
 <!-- Votre espace Wellbeing -->
@@ -372,10 +381,10 @@ main{overflow-x:hidden;}
 <script src="marquete/pack-journey.js"></script>
 <script src="marquete/wellbeing-journey.js"></script>
 <script>
-document.getElementById('pack-mini-resources').innerHTML =
-  resourceCard('AUTOÉVALUATION', '2 minutes', wbAssessment[0].title, 'Un court test pour faire le point sur votre équilibre actuel.', 'wbAssess(0)', 'Commencer') +
-  resourceCard('PODCAST · 2 VOIX', 'Environ 2 minutes', wbScripts[0].title, 'Une capsule audio, voix féminine ou masculine, avec transcription.', 'wbAudio(0)', 'Écouter') +
-  resourceCard('FILM ANIMÉ AVEC SON', 'Lecture continue', filmCatalog[3].title, 'Une histoire fictive pour illustrer un premier pas.', 'playFilm(3)', 'Regarder le film');
+document.getElementById('pack-mini-resources').innerHTML = wbResources.map(function (r) {
+  var label = r.kind === 'Regarder' ? 'Regarder' : r.kind === 'Écouter' ? 'Écouter' : r.kind === 'Évaluer' ? 'Commencer' : 'Ouvrir';
+  return resourceCard(r.kind, r.time, r.title, r.desc, r.action, label);
+}).join('');
 document.getElementById('wb-coach-section').innerHTML = coachSection(3);
 </script>
 
