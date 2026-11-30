@@ -20,7 +20,7 @@ $situations = [
 
 $piliers = [
     ['icone' => 'support_agent', 'titre' => 'Un consultant dédié à votre écoute', 'texte' => "NexRaiz constitue votre interlocuteur unique pour avancer sereinement face à une situation professionnelle délicate : écoute, analyse de votre situation et préparation de vos échanges, à votre rythme.", 'lien' => 'En savoir plus sur notre accompagnement'],
-    ['icone' => 'volunteer_activism', 'titre' => 'Une approche résolument humaine et bienveillante', 'texte' => "Nos intervenants sont formés à l'écoute et aux relations de travail. Ils assurent un climat de confiance, sans jugement, pour vous aider à reprendre la main sur votre situation.", 'lien' => 'Découvrir nos intervenants'],
+    ['icone' => 'volunteer_activism', 'titre' => 'Une approche résolument humaine et bienveillante', 'texte' => "Nos experts de l'écoute et des relations de travail assurent un climat de confiance, sans jugement, pour vous aider à reprendre la main sur votre situation.", 'lien' => 'Découvrir nos intervenants'],
     ['icone' => 'route', 'titre' => 'Une méthode claire en 4 étapes', 'texte' => "Diagnostic, analyse, accompagnement, plan d'action : un parcours structuré et transparent, pour savoir à tout moment où vous en êtes.", 'lien' => "Voir le déroulement de l'accompagnement"],
 ];
 
@@ -244,7 +244,7 @@ main{overflow-x:hidden;}
         <span class="material-symbols-outlined text-[26px]"><?php echo $s['icone']; ?></span>
       </div>
       <h3 class="font-title-md text-title-md text-[#0B1C30] font-bold"><?php echo htmlspecialchars($s['label']); ?></h3>
-      <p class="font-body-sm text-body-sm text-[#444653]"><?php echo htmlspecialchars($s['texte']); ?></p>
+      <p class="font-body-sm text-body-sm text-[#444653] text-justify"><?php echo htmlspecialchars($s['texte']); ?></p>
     </a>
     <?php endforeach; ?>
   </div>
