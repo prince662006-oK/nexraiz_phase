@@ -41,6 +41,7 @@ $faqBooster = [
 render_head('Pack Booster — Découverte', "Le Pack Booster NexRaiz vous accompagne pour accélérer votre carrière : positionnement, branding, leadership et coaching individuel.");
 render_top_header();
 ?>
+<style>@import url('marquete/style.css');</style>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 main{overflow-x:hidden;}
@@ -59,97 +60,87 @@ main [class*="font-"]{font-family:'Poppins',Arial,sans-serif!important;}
 <main class="flex flex-col relative w-full pt-16 pb-space-4xl md:pb-space-2xl bg-[#F8F9FF] min-h-[calc(100vh-5rem)]">
 
 <!-- HERO -->
-<section class="relative w-full min-h-[480px] lg:min-h-[560px] flex items-center justify-center overflow-hidden bg-[#13203F]">
-  <img src="img1_booster/high_end_corporate_professional_photography_two_cheerful_colleagues_or_career.png" alt="Consultant NexRaiz lors d'un échange stratégique" class="absolute inset-0 w-full h-full object-cover">
-  <div class="absolute inset-0 bg-gradient-to-b from-[#13203F]/85 via-[#13203F]/75 to-[#13203F]/95"></div>
-  <div class="relative z-10 max-w-4xl mx-auto px-gutter-mobile lg:px-gutter-desktop py-space-2xl text-center flex flex-col items-center gap-space-md">
-    <nav aria-label="Fil d'ariane" class="reveal-up is-visible flex items-center gap-space-2xs font-body-sm text-body-sm text-white/60 flex-wrap justify-center">
-      <a href="index.php#accompagnements" class="hover:text-white transition-colors">Nos Packs</a>
-      <span class="material-symbols-outlined text-[16px] text-white/30">chevron_right</span>
-      <span class="text-white font-semibold">Pack Booster</span>
-    </nav>
-    <span class="inline-flex items-center px-space-md py-1.5 rounded-full bg-white/10 backdrop-blur-md text-white font-label-md text-[11px] uppercase tracking-widest">
-      Programme d'accompagnement stratégique
-    </span>
-    <h1 class="font-display-lg text-display-lg-mobile md:font-display-lg md:text-display-lg text-white font-bold tracking-tight">Pack Booster NexRaiz</h1>
-    <p class="font-headline-sm text-headline-sm text-white/80 max-w-2xl font-normal">
-      Accompagnement stratégique pour propulser votre carrière : positionnement, branding, leadership et coaching individuel.
-    </p>
-    <div class="flex flex-col sm:flex-row items-center justify-center gap-space-md pt-space-sm">
-      <a href="<?php echo htmlspecialchars(step_url(2, 'booster')); ?>" class="bst-pulse inline-flex items-center justify-center px-space-lg py-3.5 rounded-lg bg-[#FFC700] text-[#13203F] font-label-lg text-label-lg font-semibold shadow-lg hover:bg-[#E6B400] hover:-translate-y-0.5 transition-all">
-        Réserver mon échange stratégique
-      </a>
-      <a href="#parcours" class="inline-flex items-center justify-center px-space-lg py-3.5 rounded-lg bg-white/10 backdrop-blur-md text-white font-label-lg text-label-lg font-semibold hover:bg-white/20 transition-all">
-        Découvrir le programme
-      </a>
+<section class="relative w-full overflow-hidden bg-[#FDF6E9]">
+  <div class="relative z-10 max-w-6xl mx-auto px-gutter-mobile lg:px-gutter-desktop py-space-2xl grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-space-xl items-center">
+    <div class="reveal-left is-visible flex flex-col items-start gap-space-sm">
+      <nav aria-label="Fil d'ariane" class="flex items-center gap-space-2xs font-body-sm text-body-sm text-[#8A6D00] flex-wrap">
+        <a href="index.php#accompagnements" class="hover:text-[#13203F] transition-colors">Nos Packs</a>
+        <span class="material-symbols-outlined text-[16px] text-[#8A6D00]/50">chevron_right</span>
+        <span class="text-[#13203F] font-semibold">Pack Booster</span>
+      </nav>
+      <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-[#0B1C30] font-bold tracking-tight">La suite de votre parcours se prépare maintenant.</h1>
+      <p class="font-body-md text-body-md text-[#444653] max-w-xl text-justify">
+        Évolution, mobilité, reconversion ou prise de fonction : clarifiez votre direction et préparez votre prochaine étape professionnelle.
+      </p>
+      <div class="flex flex-col sm:flex-row items-start sm:items-center gap-space-md pt-space-sm">
+        <a href="<?php echo htmlspecialchars(step_url(2, 'booster')); ?>" class="bst-pulse inline-flex items-center justify-center px-space-lg py-3.5 rounded-lg bg-[#FFC700] text-[#13203F] font-label-lg text-label-lg font-semibold shadow-lg hover:bg-[#E6B400] hover:-translate-y-0.5 transition-all">
+          Préparer ma prochaine étape <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+        <a href="#parcours" class="font-label-lg text-label-lg text-[#13203F] underline underline-offset-4 hover:text-[#2563EB] transition-colors">
+          Découvrir le programme
+        </a>
+      </div>
+    </div>
+    <div class="reveal-right is-visible relative flex items-center justify-center min-h-[260px]">
+      <span class="absolute -top-2 right-6 text-[64px] text-[#FFC700]" aria-hidden="true">↗</span>
+      <div class="relative w-full max-w-xs flex flex-col gap-space-sm">
+        <div class="bg-white rounded-xl shadow-md p-space-md font-label-lg text-label-lg text-[#13203F] font-bold">01 · Clarifier</div>
+        <div class="bg-white rounded-xl shadow-md p-space-md font-label-lg text-label-lg text-[#13203F] font-bold ml-space-lg">02 · Explorer</div>
+        <div class="bg-[#13203F] rounded-xl shadow-md p-space-md font-label-lg text-label-lg text-white font-bold ml-space-2xl">03 · Avancer</div>
+      </div>
     </div>
   </div>
 </section>
 
 <?php render_stepper('booster', 1); ?>
 
-<!-- Intro -->
-<section class="w-full bg-white py-space-xl px-gutter-mobile lg:px-gutter-desktop shadow-sm">
-  <div class="max-w-3xl mx-auto text-center">
-    <p class="font-body-lg text-body-lg text-[#444653] leading-relaxed">
-      Si vous êtes prêt·e à passer au niveau supérieur, votre positionnement doit parler pour vous avant même votre premier échange. Le <strong class="text-[#13203F] font-semibold">Pack Booster NexRaiz</strong> est l'espace où nous clarifions votre trajectoire, affûtons votre discours et construisons les actifs qui font de vous le choix évident — conçu pour les professionnel·les qui veulent une évolution intentionnelle et maîtrisée.
-    </p>
-  </div>
-</section>
-
 <!-- Échange stratégique -->
 <section class="w-full bg-[#EFF4FF] py-space-2xl px-gutter-mobile lg:px-gutter-desktop" id="echange-strategique">
-  <div class="max-w-6xl mx-auto">
-    <div class="text-center max-w-2xl mx-auto mb-space-xl">
-      <span class="font-label-md text-label-md uppercase tracking-widest text-[#FFC700] font-bold">Première étape</span>
-      <h2 class="font-headline-lg text-headline-lg text-[#0B1C30] mt-space-2xs">Commencez par un échange stratégique</h2>
-      <p class="font-body-lg text-body-lg text-[#444653] mt-space-sm">
-        Un échange ciblé pour faire le point sur votre trajectoire. Vous repartez avec une feuille de route claire et une recommandation sur mesure.
-      </p>
-    </div>
-    <div class="reveal-up grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center bg-white rounded-xl p-space-lg lg:p-space-xl shadow-md">
-      <div class="lg:col-span-5">
-        <div class="rounded-xl overflow-hidden shadow-lg aspect-[4/3]">
-          <img src="img1_booster/corporate_coaching_and_career_transition_photography_a_professional_career.png" alt="Échange stratégique avec un consultant NexRaiz" class="w-full h-full object-cover">
-        </div>
-      </div>
-      <div class="lg:col-span-7 flex flex-col gap-space-sm">
-        <div>
-          <span class="inline-flex items-center px-space-sm py-1 rounded-full bg-[#DCE9FF] text-[#13203F] font-label-md text-[11px] font-bold uppercase tracking-wider mb-space-xs">Diagnostic &amp; plan d'action</span>
-          <h3 class="font-headline-md text-headline-md text-[#0B1C30] font-bold">Échange stratégique de positionnement</h3>
-          <p class="font-body-md text-body-md text-[#8A6D00] font-medium italic mt-space-2xs">Un échange ciblé pour réaligner votre direction et cartographier vos prochaines étapes.</p>
-        </div>
-        <p class="font-body-md text-body-md text-[#444653]">
-          C'est le point de départ de votre Pack Booster. Nous clarifions votre prochain objectif, affinons le récit de votre parcours et bâtissons un plan d'action immédiatement activable.
-        </p>
-        <div class="bg-[#F8F9FF] rounded-lg p-space-md">
-          <p class="font-label-lg text-label-lg text-[#0B1C30] font-semibold mb-space-xs">Vous repartez avec :</p>
-          <ul class="flex flex-col gap-space-xs font-body-md text-body-md text-[#444653]">
-            <li class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-[#FFC700] text-[20px] shrink-0">check_circle</span><span>Une synthèse claire de votre direction et de votre prochain mouvement</span></li>
-            <li class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-[#FFC700] text-[20px] shrink-0">check_circle</span><span>Votre feuille de route, avec priorités et étapes concrètes</span></li>
-            <li class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-[#FFC700] text-[20px] shrink-0">check_circle</span><span>Une recommandation précise pour la suite de votre accompagnement</span></li>
-          </ul>
-        </div>
-        <div class="flex pt-space-2xs">
-          <a href="<?php echo htmlspecialchars(step_url(2, 'booster')); ?>" class="inline-flex items-center justify-center px-space-lg py-3 rounded-lg bg-[#FFC700] text-[#13203F] font-label-lg text-label-lg font-semibold shadow-md hover:bg-[#E6B400] transition-all">
-            Réserver mon échange
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Pourquoi c'est essentiel -->
-<section class="w-full bg-[#13203F] text-white py-space-xl px-gutter-mobile lg:px-gutter-desktop">
-  <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-space-md">
-    <h2 class="font-headline-lg text-headline-lg text-white">Pourquoi c'est essentiel</h2>
-    <p class="font-body-lg text-body-lg text-white/75">
-      Un travail d'excellence ne parle pas toujours de lui-même. Le <strong class="text-white">Pack Booster NexRaiz</strong> comble l'écart entre ce que vous accomplissez réellement et la manière dont vous êtes perçu·e, grâce à la stratégie, au récit et à l'exécution.
+  <div class="w-full max-w-6xl mx-auto text-center">
+    <span class="font-label-md text-label-md uppercase tracking-widest text-[#8A6D00] font-bold">Pack Booster RH · Première étape</span>
+    <h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-[#0B1C30] font-bold mt-space-2xs">Commencez par un échange stratégique</h2>
+    <p class="font-body-md text-body-md text-[#444653] italic mt-space-xs max-w-2xl mx-auto">
+      Clarifiez votre positionnement et repartez avec un plan d'action concret.
     </p>
-    <a href="#echange-strategique" class="inline-flex items-center justify-center px-space-lg py-3 rounded-lg bg-[#FFC700] text-[#13203F] font-label-lg text-label-lg font-semibold shadow-lg hover:bg-[#E6B400] hover:-translate-y-0.5 transition-all">
-      Réserver mon échange stratégique
-    </a>
+  </div>
+  <div class="max-w-6xl mx-auto mt-space-xl">
+    <p class="text-center font-label-lg text-label-lg text-[#13203F] font-bold uppercase tracking-wider mb-space-lg">Au cours de votre échange</p>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+      <div class="reveal-up bg-white rounded-xl p-space-lg shadow-sm flex flex-col gap-space-xs">
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#FFF4CC] text-[#8A6D00] font-label-lg text-label-lg font-bold">01</span>
+        <h3 class="font-headline-sm text-headline-sm text-[#0B1C30] font-bold mt-space-2xs">Faire le point</h3>
+        <p class="font-body-sm text-body-sm text-[#444653]">Clarifier votre situation, vos attentes et votre prochain objectif.</p>
+      </div>
+      <div class="reveal-up bg-white rounded-xl p-space-lg shadow-sm flex flex-col gap-space-xs" style="transition-delay:90ms">
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#FFF4CC] text-[#8A6D00] font-label-lg text-label-lg font-bold">02</span>
+        <h3 class="font-headline-sm text-headline-sm text-[#0B1C30] font-bold mt-space-2xs">Affiner votre positionnement</h3>
+        <p class="font-body-sm text-body-sm text-[#444653]">Mieux présenter votre parcours et préciser votre direction.</p>
+      </div>
+      <div class="reveal-up bg-white rounded-xl p-space-lg shadow-sm flex flex-col gap-space-xs" style="transition-delay:180ms">
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#FFF4CC] text-[#8A6D00] font-label-lg text-label-lg font-bold">03</span>
+        <h3 class="font-headline-sm text-headline-sm text-[#0B1C30] font-bold mt-space-2xs">Construire votre plan d'action</h3>
+        <p class="font-body-sm text-body-sm text-[#444653]">Définir vos priorités et vos prochaines étapes.</p>
+      </div>
+    </div>
+    <div class="reveal-up bg-[#13203F] rounded-xl p-space-lg lg:p-space-xl mt-space-lg flex flex-col md:flex-row gap-space-lg items-center justify-between">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-space-lg flex-grow">
+        <div class="flex flex-col gap-space-2xs">
+          <span class="inline-flex items-center gap-space-2xs font-label-md text-label-md text-white font-bold"><span class="material-symbols-outlined text-[#FFC700] text-[18px]">check_circle</span>Une synthèse claire</span>
+          <p class="font-body-sm text-body-sm text-white/70">Votre cap et votre prochaine étape</p>
+        </div>
+        <div class="flex flex-col gap-space-2xs">
+          <span class="inline-flex items-center gap-space-2xs font-label-md text-label-md text-white font-bold"><span class="material-symbols-outlined text-[#FFC700] text-[18px]">check_circle</span>Une feuille de route</span>
+          <p class="font-body-sm text-body-sm text-white/70">Vos priorités et les actions à engager</p>
+        </div>
+        <div class="flex flex-col gap-space-2xs">
+          <span class="inline-flex items-center gap-space-2xs font-label-md text-label-md text-white font-bold"><span class="material-symbols-outlined text-[#FFC700] text-[18px]">check_circle</span>Une recommandation sur mesure</span>
+          <p class="font-body-sm text-body-sm text-white/70">La suite de votre accompagnement</p>
+        </div>
+      </div>
+      <a href="<?php echo htmlspecialchars(step_url(2, 'booster')); ?>" class="shrink-0 inline-flex items-center justify-center px-space-lg py-3 rounded-lg bg-[#FFC700] text-[#13203F] font-label-lg text-label-lg font-semibold shadow-md hover:bg-[#E6B400] transition-all whitespace-nowrap">
+        Réserver mon échange <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -219,13 +210,34 @@ main [class*="font-"]{font-family:'Poppins',Arial,sans-serif!important;}
 
 <!-- Méthode / philosophie -->
 <section class="w-full bg-[#EFF4FF] py-space-2xl px-gutter-mobile lg:px-gutter-desktop">
-  <div class="max-w-3xl mx-auto text-center flex flex-col gap-space-sm">
-    <span class="font-label-md text-label-md uppercase tracking-widest text-[#FFC700] font-bold">Notre approche</span>
-    <h2 class="font-headline-lg text-headline-lg text-[#0B1C30]">La méthode NexRaiz Booster</h2>
+  <div class="max-w-4xl mx-auto text-center flex flex-col gap-space-xs">
+    <span class="font-label-md text-label-md uppercase tracking-widest text-[#8A6D00] font-bold">Notre approche</span>
+    <h2 class="font-headline-lg text-headline-lg text-[#0B1C30] font-bold">La méthode NexRaiz Booster</h2>
     <p class="font-body-md text-body-md text-[#13203F] font-semibold italic">Là où le récit rencontre la stratégie et où le leadership prend forme.</p>
-    <p class="font-body-lg text-body-lg text-[#444653] mt-space-2xs">
+    <p class="font-body-md text-body-md text-[#444653] mt-space-2xs text-justify">
       Le Pack Booster s'appuie sur une approche qui allie positionnement de carrière, stratégie et préparation à la prise de parole. C'est ainsi que nous construisons votre clarté, renforçons votre message et préparons votre prochaine étape avec intention.
     </p>
+  </div>
+  <div class="max-w-5xl mx-auto mt-space-xl">
+    <p class="text-center font-label-md text-label-md text-[#13203F] uppercase tracking-wider font-bold mb-space-lg">Trois piliers complémentaires</p>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+      <div class="reveal-up bg-white rounded-xl p-space-lg shadow-sm flex flex-col items-center text-center gap-space-xs">
+        <span class="w-12 h-12 rounded-full bg-[#FFF4CC] text-[#8A6D00] flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">trending_up</span></span>
+        <h3 class="font-headline-sm text-headline-sm text-[#0B1C30] font-bold">Positionnement de carrière</h3>
+        <p class="font-body-sm text-body-sm text-[#444653]">Clarifiez votre parcours et la direction que vous souhaitez prendre.</p>
+      </div>
+      <div class="reveal-up bg-white rounded-xl p-space-lg shadow-sm flex flex-col items-center text-center gap-space-xs" style="transition-delay:90ms">
+        <span class="w-12 h-12 rounded-full bg-[#FFF4CC] text-[#8A6D00] flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">route</span></span>
+        <h3 class="font-headline-sm text-headline-sm text-[#0B1C30] font-bold">Stratégie</h3>
+        <p class="font-body-sm text-body-sm text-[#444653]">Préparez votre prochaine étape avec intention.</p>
+      </div>
+      <div class="reveal-up bg-white rounded-xl p-space-lg shadow-sm flex flex-col items-center text-center gap-space-xs" style="transition-delay:180ms">
+        <span class="w-12 h-12 rounded-full bg-[#FFF4CC] text-[#8A6D00] flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">campaign</span></span>
+        <h3 class="font-headline-sm text-headline-sm text-[#0B1C30] font-bold">Préparation à la prise de parole</h3>
+        <p class="font-body-sm text-body-sm text-[#444653]">Renforcez votre message et votre posture, avec clarté.</p>
+      </div>
+    </div>
+    <p class="text-center font-body-sm text-body-sm text-[#8A6D00] font-semibold mt-space-lg">— Pour avancer avec clarté et intention.</p>
   </div>
 </section>
 
@@ -258,6 +270,17 @@ main [class*="font-"]{font-family:'Poppins',Arial,sans-serif!important;}
         <span class="inline-flex items-center justify-center px-space-md py-2.5 rounded-lg bg-[#E5EEFF] text-[#444653] font-label-md text-label-md font-semibold">Bientôt disponible</span>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- Ressources gratuites : mini-test, podcast, film -->
+<section class="w-full bg-white py-space-2xl px-gutter-mobile lg:px-gutter-desktop">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-space-xl">
+      <span class="font-label-md text-label-md uppercase tracking-widest text-[#8A6D00] font-bold">Pour commencer librement</span>
+      <h2 class="font-headline-lg text-headline-lg text-[#0B1C30] mt-space-2xs">Un mini-test, un podcast, un film</h2>
+    </div>
+    <div class="wb-grid" id="pack-mini-resources"></div>
   </div>
 </section>
 
@@ -322,24 +345,6 @@ main [class*="font-"]{font-family:'Poppins',Arial,sans-serif!important;}
   </div>
 </section>
 
-<!-- CTA finale -->
-<section class="w-full bg-[#13203F] text-white py-space-2xl px-gutter-mobile lg:px-gutter-desktop">
-  <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-space-md">
-    <h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white font-bold">Prêt à passer au niveau supérieur ?</h2>
-    <p class="font-body-lg text-body-lg text-white/75">
-      Commencez par votre échange stratégique et repartez avec un plan d'action immédiatement activable.
-    </p>
-    <div class="flex flex-col sm:flex-row items-center justify-center gap-space-md pt-space-2xs">
-      <a href="<?php echo htmlspecialchars(step_url(2, 'booster')); ?>" class="inline-flex items-center justify-center px-space-lg py-3.5 rounded-lg bg-[#FFC700] text-[#13203F] font-label-lg text-label-lg font-semibold shadow-lg hover:bg-[#E6B400] hover:-translate-y-0.5 transition-all">
-        Réserver mon échange stratégique
-      </a>
-      <a href="#parcours" class="inline-flex items-center justify-center px-space-lg py-3.5 rounded-lg bg-white/10 text-white font-label-lg text-label-lg font-semibold hover:bg-white/20 transition-all">
-        Découvrir le programme
-      </a>
-    </div>
-  </div>
-</section>
-
 <script>
 (function () {
   var cibles = document.querySelectorAll('.reveal-up, .reveal-scale, .reveal-left, .reveal-right');
@@ -393,6 +398,18 @@ main [class*="font-"]{font-family:'Poppins',Arial,sans-serif!important;}
     majTemoignage(indexCourant);
   });
 })();
+</script>
+
+<dialog id="modal">
+  <button class="close" onclick="modal.close()" aria-label="Fermer">×</button>
+  <div id="modalBody"></div>
+</dialog>
+<script src="marquete/pack-journey.js"></script>
+<script>
+document.getElementById('pack-mini-resources').innerHTML =
+  resourceCard('QUESTIONNAIRE', '3 minutes', packContent[2].quizTitle, 'Trois questions pour organiser votre réflexion et choisir une première ressource.', 'packQuiz(2)', 'Commencer') +
+  resourceCard('PODCAST · 2 VOIX', 'Environ 2 minutes', packPodcasts[4].title, 'Une capsule audio, voix féminine ou masculine, avec transcription.', 'packAudio(4)', 'Écouter') +
+  resourceCard('FILM ANIMÉ AVEC SON', 'Lecture continue', filmCatalog[2].title, 'Une histoire fictive pour illustrer une prochaine étape.', 'playFilm(2)', 'Regarder le film');
 </script>
 
 <?php render_footer(); ?>
