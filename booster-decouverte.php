@@ -14,11 +14,6 @@ $volets = [
     ['titre' => 'Coaching individuel', 'texte' => 'Un accompagnement continu à chaque étape clé de votre parcours.', 'liste' => ['Espace confidentiel et à votre rythme', 'Stratégie adaptée à votre situation', 'Priorisation de vos objectifs', 'Consultant dédié tout au long du pack'], 'photo' => 'img1_booster/high_end_corporate_professional_photography_two_cheerful_colleagues_or_career.png'],
 ];
 
-$ressourcesBooster = [
-    ['titre' => 'Guide de rebond professionnel', 'texte' => 'Les repères essentiels pour avancer avec méthode après une transition.', 'photo' => "img1_booster/Capture d'écran 2026-11-21 143225.png", 'fichier' => 'guide-rebond-professionnel.txt'],
-    ['titre' => 'Guide express CV & LinkedIn', 'texte' => 'Des conseils concrets pour actualiser votre CV et votre profil.', 'photo' => "img1_booster/Capture d'écran 2026-11-21 143247.png", 'fichier' => 'guide-cv-linkedin.txt'],
-];
-
 $etapesBooster = [
     ['titre' => 'Échange stratégique', 'texte' => 'Nous clarifions votre objectif et construisons votre feuille de route.', 'icone' => 'explore'],
     ['titre' => 'Choix du plan d\'action', 'texte' => "Carrière, branding, leadership ou coaching : nous adaptons l'accompagnement à votre priorité.", 'icone' => 'route'],
@@ -256,40 +251,9 @@ main [class*="font-"]{font-family:'Poppins',Arial,sans-serif!important;}
 <section class="w-full bg-white py-space-2xl px-gutter-mobile lg:px-gutter-desktop">
   <div class="max-w-6xl mx-auto">
     <div class="text-center max-w-2xl mx-auto mb-space-xl">
-      <h2 class="font-headline-lg text-headline-lg text-[#0B1C30]">Vos premières ressources</h2>
-      <p class="font-body-lg text-body-lg text-[#444653] mt-space-2xs">Des guides gratuits pour avancer dès maintenant, à votre rythme.</p>
-    </div>
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
-      <?php foreach ($ressourcesBooster as $i => $r): ?>
-      <div class="reveal-up bg-[#F8F9FF] rounded-xl p-space-lg flex flex-col gap-space-md shadow-sm hover:shadow-md transition-all" style="transition-delay:<?php echo $i * 80; ?>ms">
-        <div class="h-40 rounded-lg overflow-hidden bg-[#DCE9FF]">
-          <img src="<?php echo htmlspecialchars($r['photo']); ?>" alt="<?php echo htmlspecialchars($r['titre']); ?>" class="w-full h-full object-cover">
-        </div>
-        <h3 class="font-title-md text-title-md text-[#0B1C30] font-bold"><?php echo htmlspecialchars($r['titre']); ?></h3>
-        <p class="font-body-md text-body-md text-[#444653] flex-grow"><?php echo htmlspecialchars($r['texte']); ?></p>
-        <a href="ressources-booster/<?php echo htmlspecialchars($r['fichier']); ?>" download class="inline-flex items-center justify-center gap-space-2xs px-space-md py-2.5 rounded-lg bg-[#FFC700] text-[#13203F] font-label-md text-label-md font-semibold hover:bg-[#E6B400] transition-all">
-          <span class="material-symbols-outlined text-[18px]">download</span>Télécharger le guide
-        </a>
-      </div>
-      <?php endforeach; ?>
-      <div class="reveal-up bg-[#F8F9FF] rounded-xl p-space-lg flex flex-col gap-space-md shadow-sm" style="transition-delay:160ms">
-        <div class="h-40 rounded-lg overflow-hidden bg-[#DCE9FF]">
-          <img src="img1_booster/Capture d'écran 2026-11-21 143311.png" alt="Scorecard de marque personnelle" class="w-full h-full object-cover">
-        </div>
-        <h3 class="font-title-md text-title-md text-[#0B1C30] font-bold">Scorecard de marque personnelle</h3>
-        <p class="font-body-md text-body-md text-[#444653] flex-grow">Évaluez et renforcez votre présence professionnelle : visibilité, crédibilité, influence.</p>
-        <span class="inline-flex items-center justify-center px-space-md py-2.5 rounded-lg bg-[#E5EEFF] text-[#444653] font-label-md text-label-md font-semibold">Bientôt disponible</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Ressources gratuites : mini-test, podcast, film -->
-<section class="w-full bg-white py-space-2xl px-gutter-mobile lg:px-gutter-desktop">
-  <div class="max-w-6xl mx-auto">
-    <div class="text-center max-w-2xl mx-auto mb-space-xl">
-      <span class="font-label-md text-label-md uppercase tracking-widest text-[#8A6D00] font-bold">Pour commencer librement</span>
-      <h2 class="font-headline-lg text-headline-lg text-[#0B1C30] mt-space-2xs">Un mini-test, un podcast, un film</h2>
+      <span class="font-label-md text-label-md uppercase tracking-widest text-[#8A6D00] font-bold">Un besoin concret</span>
+      <h2 class="font-headline-lg text-headline-lg text-[#0B1C30] mt-space-2xs">Vos premières ressources</h2>
+      <p class="font-body-lg text-body-lg text-[#444653] mt-space-2xs">Des guides et des outils gratuits pour avancer dès maintenant, à votre rythme.</p>
     </div>
     <div class="wb-grid" id="pack-mini-resources"></div>
   </div>
@@ -419,7 +383,12 @@ main [class*="font-"]{font-family:'Poppins',Arial,sans-serif!important;}
 <script>
 document.getElementById('pack-mini-resources').innerHTML =
   resourceCard('QUESTIONNAIRE', '3 minutes', packContent[2].quizTitle, 'Trois questions pour organiser votre réflexion et choisir une première ressource.', 'packQuiz(2)', 'Commencer') +
+  resourceCard('CHECKLIST', '2 minutes', 'Mes repères avant de commencer', 'Repérez les points déjà préparés et ceux qu\'il reste à clarifier.', 'packCheck(2)', 'Faire le point') +
+  resourceCard('CARNET PERSONNEL', '3 minutes', packContent[2].tools[0].title, 'Un espace pour préparer vos idées. Vos notes peuvent être téléchargées.', 'packJournal(2,0)', 'Ouvrir mon carnet') +
+  resourceCard('GUIDE PDF', 'Téléchargement', 'Guide de rebond professionnel', 'Les repères essentiels pour avancer avec méthode après une transition.', "window.location='ressources-booster/guide-rebond-professionnel.txt'", 'Télécharger') +
+  resourceCard('GUIDE PDF', 'Téléchargement', 'Guide express CV & LinkedIn', 'Des conseils concrets pour actualiser votre CV et votre profil.', "window.location='ressources-booster/guide-cv-linkedin.txt'", 'Télécharger') +
   resourceCard('PODCAST · 2 VOIX', 'Environ 2 minutes', packPodcasts[4].title, 'Une capsule audio, voix féminine ou masculine, avec transcription.', 'packAudio(4)', 'Écouter') +
+  resourceCard('PODCAST · 2 VOIX', 'Environ 2 minutes', packPodcasts[5].title, 'Une capsule audio, voix féminine ou masculine, avec transcription.', 'packAudio(5)', 'Écouter') +
   resourceCard('FILM ANIMÉ AVEC SON', 'Lecture continue', filmCatalog[2].title, 'Une histoire fictive pour illustrer une prochaine étape.', 'playFilm(2)', 'Regarder le film');
 </script>
 
