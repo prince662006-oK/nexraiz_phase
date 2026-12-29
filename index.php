@@ -1,11 +1,13 @@
 <?php
 require __DIR__ . '/includes/bootstrap.php';
 ?>
+
 <!doctype html>
-<html lang="fr">
+<html lang="fr" translate="no" class="notranslate">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta name="google" content="notranslate">
         <title>NexRaiz — Vos parcours, un même élan</title>
         <meta name="description" content="Emploi, évolution, difficultés au travail, équilibre : découvrez les accompagnements NexRaiz pour votre vie professionnelle.">
         <link rel="icon" href="uploads/LOGO0.png" type="image/png">

@@ -94,10 +94,11 @@ function render_head(string $title, string $description = "Le Pack Assistance Ne
 {
 ?>
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" translate="no" class="notranslate">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="google" content="notranslate">
 <title><?php echo htmlspecialchars($title); ?></title>
 <meta name="description" content="<?php echo htmlspecialchars($description); ?>">
 <link rel="icon" href="uploads/LOGO0.png" type="image/png">

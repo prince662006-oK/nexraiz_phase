@@ -52,10 +52,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 // rechargement si la page arrive vide.
                 ?>
                 <!DOCTYPE html>
-                <html lang="fr">
+                <html lang="fr" translate="no" class="notranslate">
                 <head>
                 <meta charset="utf-8">
                 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <meta name="google" content="notranslate">
                 <title>Redirection vers Neemii Pay…</title>
                 <style>
                   body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#faf8ff;font-family:"Segoe UI",Arial,sans-serif;padding:24px;box-sizing:border-box;}
